@@ -1,72 +1,54 @@
-# Completion Strategy
+# Completion Strategy (Optimized, Human Readable)
 
-## Strategic Objective
-Reach Story Mode 100% with minimum rework and maximum execution reliability.
+## The Main Goal
+Reach Story Mode 100% with:
+- minimal backtracking,
+- minimal RNG pain at the end,
+- and minimal "why is this not counting" confusion.
 
-## Constraints
-1. Scope is Story 100 only (no trophy/platinum requirements in critical path).
-2. Audience knows core gameplay but is new to full completion workflows.
-3. Detail is prioritized over brevity.
+## The Order That Actually Works Best
+1. Do story progression steadily.
+2. Start long-tail side systems as soon as they unlock.
+3. Keep all challenge categories moving in parallel.
+4. Leave only true lock-gated content for epilogue/New Austin.
 
-## Route Philosophy
-1. Start with low-friction guaranteed progress to build momentum.
-2. Start long-tail chains early so they progress passively.
-3. Progress challenge trees in parallel, not sequentially.
-4. Reserve epilogue-gated objectives for dedicated New Austin phase.
-5. Run frequent verification checkpoints instead of one giant final audit.
+## Why "Story First, Side Later" Is Worse
+If you postpone everything until the end, you create one giant cleanup wall made of:
+- Exotics,
+- Hunting Requests,
+- Challenge ranks,
+- Compendium counters,
+- and random encounter grind.
 
-## Priority Stack
-Apply this order when tradeoffs appear:
-1. Correctness of completion state.
-2. Dependency safety.
-3. Recovery resilience.
-4. Travel efficiency.
-5. Optional optimization (gold, flavor extras).
+This is exactly what this route avoids.
 
-## Long-Tail Objectives To Start Early
-1. Exotics (`Duchesses and Other Animals`).
-2. Hunting requests (`A Better World, A New Friend`).
-3. Chance encounters count.
-4. Challenge categories with RNG/streak gates.
+## What To Start Early
+Start these as early as possible:
+1. Stranger strands that overlap required collectibles.
+2. Chance encounter count.
+3. Cigarette card set progress.
+4. Rock carvings and dreamcatchers.
+5. Challenge categories (all of them, in rotation).
 
-## Common Failure Patterns and Prevention
-1. Failure: tracker assumptions without verification.
-   Prevention: mandatory verify-after-action loop.
-2. Failure: challenge tunnel vision.
-   Prevention: rotate trees after repeated fails.
-3. Failure: leaving epilogue-only tasks too late.
-   Prevention: dedicated New Austin cleanup phase.
-4. Failure: random-event procrastination.
-   Prevention: passively farm encounters from phase R01 onward.
+Start these when chapter-locked:
+1. Exotics (`Duchesses and Other Animals`) after Chapter 4 unlock.
+2. Final New Austin-dependent tasks in epilogue.
 
-## Quality Gates (Hard)
-A requirement can be marked complete only if:
-1. Tracker counter/checkbox is verified in game.
-2. Branch issues linked to that requirement are either closed or explicitly deferred with route step.
-3. Requirement notes include source IDs for factual claims.
+## Practical Priority Order
+When deciding what to do next, use this order:
+1. Anything that unlocks other requirements.
+2. Anything that is chapter-dependent.
+3. Anything with long grind time.
+4. Everything else.
 
-A route phase can be marked complete only if:
-1. All phase steps are verified.
-2. No unresolved critical branch remains from that phase.
+## Verification Rule (Non-Negotiable)
+A requirement is not complete until the in-game tracker confirms it.
 
-## Data Integrity Rules
-1. In-game tracker is authoritative over external sources.
-2. Source conflicts must be logged in `docs/appendices/b-conflict-log.md`.
-3. Medium-confidence entries require re-verification in final phase.
+## When You Feel Stuck
+If any objective stalls for more than 20-30 minutes:
+1. Stop brute forcing.
+2. Open the troubleshooting guide (`docs/06-branching-logic-matrix.md`).
+3. Use the specific recovery step for that type of stall.
 
-## Acceptance Criteria For Full Run
-1. All five category blocks are checked in Total Completion.
-2. No requirement entry remains unverified.
-3. Branch backlog contains no completion-impacting open branch.
-4. Source conflicts are resolved or explicitly documented with confidence downgrade.
-
-## Test Scenarios
-1. Route continuity test: any step can recover through one mapped branch path.
-2. Requirement portability test: any requirement can be completed from index entry alone.
-3. Tracker integrity test: each completed requirement has explicit in-game verification note.
-4. Final audit test: total completion reads 100% with no inferred assumptions.
-
-## Operational Defaults
-1. Use route-first mode unless branch recovery is active.
-2. Prefer geographic batching when dependency-safe.
-3. Defer optional gold optimization if it slows core completion path.
+## Endgame Rule
+By the time you reach epilogue cleanup, you should be finishing leftovers, not starting entire systems.
