@@ -1,0 +1,236 @@
+---
+import "../styles/global.css";
+
+interface NavItem {
+  href: string;
+  title: string;
+}
+
+interface Props {
+  title: string;
+  navItems: NavItem[];
+  currentHref: string;
+  sourcePath: string;
+}
+
+const { title, navItems, currentHref, sourcePath } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title} | RDR2 Walkthrough</title>
+  </head>
+  <body class="guide-body">
+    <div class="guide-shell">
+      <aside class="guide-sidebar">
+        <div class="guide-sidebar-header">
+          <h1>RDR2 100% Guide</h1>
+          <p>Story 100% completion workspace</p>
+        </div>
+
+        <nav aria-label="Guide navigation">
+          <ul class="guide-nav-list">
+            {
+              navItems.map((item) => {
+                const isActive = item.href === currentHref;
+                return (
+                  <li>
+                    <a href={item.href} class:list={{ "nav-link": true, active: isActive }}>
+                      {item.title}
+                    </a>
+                  </li>
+                );
+              })
+            }
+          </ul>
+        </nav>
+
+        <div class="guide-sidebar-actions">
+          <button type="button" data-reset-checks>Reset all checks</button>
+          <p data-check-summary>0 completed items on this page</p>
+        </div>
+      </aside>
+
+      <main class="guide-main">
+        <header class="guide-main-header">
+          <a href="/">Home</a>
+          <a href="/guide/README.md">Guide Root</a>
+        </header>
+
+        <article class="markdown-content" data-guide-content data-guide-source-path={sourcePath}>
+          <slot />
+        </article>
+      </main>
+    </div>
+
+    <script is:inline>
+      (() => {
+        const STORAGE_KEY = "rdr2-walkthrough-checks-v1";
+        const contentRoot = document.querySelector("[data-guide-content]");
+        const resetButton = document.querySelector("[data-reset-checks]");
+        const summaryNode = document.querySelector("[data-check-summary]");
+
+        if (!contentRoot) return;
+        const sourcePath = contentRoot.getAttribute("data-guide-source-path") ?? "";
+        const contentBase = new URL(`/guide/${sourcePath}`, window.location.origin);
+
+        function loadState() {
+          try {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            return raw ? JSON.parse(raw) : {};
+          } catch {
+            return {};
+          }
+        }
+
+        function saveState(state) {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        }
+
+        function normalizeText(value) {
+          return value.replace(/\s+/g, " ").trim().toLowerCase();
+        }
+
+        function canonicalInternalLink(href) {
+          if (!href) return null;
+          if (
+            href.startsWith("http://") ||
+            href.startsWith("https://") ||
+            href.startsWith("mailto:") ||
+            href.startsWith("tel:")
+          ) {
+            return null;
+          }
+
+          try {
+            const absolute = new URL(href, contentBase);
+            if (absolute.origin !== window.location.origin) return null;
+            if (!absolute.pathname.startsWith("/guide/")) return null;
+            return `${absolute.pathname}${absolute.hash}`;
+          } catch {
+            return null;
+          }
+        }
+
+        function normalizeGuideLinks() {
+          for (const anchor of contentRoot.querySelectorAll("a[href]")) {
+            const rawHref = anchor.getAttribute("href") ?? "";
+            const canonical = canonicalInternalLink(rawHref);
+            if (!canonical) continue;
+            anchor.setAttribute("href", canonical);
+          }
+        }
+
+        function itemKey(li) {
+          const firstInternalLink = li.querySelector("a[href]");
+          const href = firstInternalLink?.getAttribute("href") ?? "";
+          const linkedKey = canonicalInternalLink(href);
+
+          if (linkedKey) {
+            return `link:${linkedKey}`;
+          }
+
+          const textKey = normalizeText(li.textContent ?? "");
+          if (!textKey) return null;
+          return `text:${sourcePath}::${textKey}`;
+        }
+
+        let state = loadState();
+
+        function syncByKey(key, checked) {
+          for (const li of contentRoot.querySelectorAll("li[data-check-key]")) {
+            if (li.dataset.checkKey !== key) continue;
+            const checkbox = li.querySelector(':scope > input[type="checkbox"]');
+            if (!(checkbox instanceof HTMLInputElement)) continue;
+            checkbox.checked = checked;
+            li.classList.toggle("is-complete", checked);
+          }
+        }
+
+        function updateSummary() {
+          if (!summaryNode) return;
+          const items = Array.from(contentRoot.querySelectorAll("li[data-check-key]"));
+          const completed = items.filter((item) => item.classList.contains("is-complete")).length;
+          summaryNode.textContent = `${completed} completed items on this page`;
+        }
+
+        function bindChecklist() {
+          for (const li of contentRoot.querySelectorAll("li")) {
+            if (li.dataset.checkReady === "1") continue;
+
+            const key = itemKey(li);
+            if (!key) continue;
+
+            li.dataset.checkReady = "1";
+            li.dataset.checkKey = key;
+            li.classList.add("checkable-item");
+
+            const checkbox = document.createElement("input");
+            checkbox.type = "checkbox";
+            checkbox.setAttribute("aria-label", "Mark item complete");
+            checkbox.checked = Boolean(state[key]);
+            li.classList.toggle("is-complete", checkbox.checked);
+
+            checkbox.addEventListener("change", () => {
+              if (checkbox.checked) {
+                state[key] = true;
+              } else {
+                delete state[key];
+              }
+
+              saveState(state);
+              syncByKey(key, checkbox.checked);
+              updateSummary();
+            });
+
+            li.insertBefore(checkbox, li.firstChild);
+          }
+
+          updateSummary();
+        }
+
+        normalizeGuideLinks();
+        bindChecklist();
+
+        window.addEventListener("storage", (event) => {
+          if (event.key !== STORAGE_KEY) return;
+          state = loadState();
+
+          for (const li of contentRoot.querySelectorAll("li[data-check-key]")) {
+            const key = li.dataset.checkKey;
+            if (!key) continue;
+
+            const checkbox = li.querySelector(':scope > input[type="checkbox"]');
+            if (!(checkbox instanceof HTMLInputElement)) continue;
+
+            const checked = Boolean(state[key]);
+            checkbox.checked = checked;
+            li.classList.toggle("is-complete", checked);
+          }
+
+          updateSummary();
+        });
+
+        resetButton?.addEventListener("click", () => {
+          const confirmed = window.confirm("Reset all checklist progress across every page?");
+          if (!confirmed) return;
+
+          localStorage.removeItem(STORAGE_KEY);
+          state = {};
+
+          for (const li of contentRoot.querySelectorAll("li[data-check-key]")) {
+            const checkbox = li.querySelector(':scope > input[type="checkbox"]');
+            if (!(checkbox instanceof HTMLInputElement)) continue;
+            checkbox.checked = false;
+            li.classList.remove("is-complete");
+          }
+
+          updateSummary();
+        });
+      })();
+    </script>
+  </body>
+</html>
