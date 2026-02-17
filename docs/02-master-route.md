@@ -1,1101 +1,800 @@
-# Master Route (Definitive 100% Order, Side-Content First, Chapter-Aware)
+# Master Route (Single Prescriptive Order)
 
-This is the full run order for a fresh Story Mode playthrough targeting 100% with minimal endgame cleanup.
+This is one strict order, not a menu of options.
 
-Design principles of this route:
-1. Start long-tail requirements as soon as systems unlock.
-2. Keep chapter-locked work inside the chapter where it is cheapest.
-3. Keep challenge, collectible, and compendium progress moving every chapter.
-4. Use epilogue only for true map-gated cleanup (mostly New Austin content).
+Rules for this route:
+1. Complete steps in order.
+2. Do not start a chapter transition mission until the checkpoint step right before it is complete.
+3. If a task can technically be done elsewhere, that is ignored in this route. This page gives one chosen execution path.
 
-How to use this page:
-1. Follow items in order.
-2. Mark items complete as you go.
-3. Open linked deep dives for exhaustive instructions:
-   1. Requirement details: `docs/03-requirements-index.md`
-   2. Story mission gold objectives: `docs/04-gold-medal-methodology.md`
-   3. Rank-by-rank challenges: `docs/07-challenges-roadmap.md`
+Deep-dive links:
+1. Requirement details: `docs/03-requirements-index.md`
+2. Gold objectives for each story mission: `docs/04-gold-medal-methodology.md`
+3. Challenge rank details: `docs/07-challenges-roadmap.md`
 
 ---
 
-## Chapter 1 (Colter): Story Push + Early Gold Foundation
+## Chapter 1 (Colter)
 
-### Outlaws from the West
-- Location: Colter camp story opener.
-- Prerequisites: New game start.
-- Why now: Mandatory opener and your first chance to build gold-medal discipline.
-- Gold requirements: 15 headshots, 80% accuracy, Dead Eye usage target. See `docs/04-gold-medal-methodology.md#outlaws-from-the-west`.
-- Rewards/progress impact: story progression only, but builds combat rhythm for later timed golds.
-- Tips:
-  1. Do not spam shots; accuracy medals are easier if you shoot less.
-  2. Use short Dead Eye bursts on guaranteed headshot lines.
-
-### Enter, Pursued by a Memory
+### Step 1.01: Outlaws from the West
 - Location: Colter camp.
-- Prerequisites: Complete previous mission.
-- Why now: Mandatory; clean wolf shooting teaches no-damage discipline.
-- Gold requirements: Wolf clean-up without damage and 80% accuracy. See `docs/04-gold-medal-methodology.md#enter-pursued-by-a-memory`.
-- Rewards/progress impact: story progression.
+- Prerequisites: New game.
+- Gold: `docs/04-gold-medal-methodology.md#outlaws-from-the-west`.
+- Progress impact: story opener.
 - Tips:
-  1. Center camera on wolf lanes before each lunge.
-  2. Single shots beat panic firing.
+  1. Fire fewer shots for easier accuracy control.
 
-### Old Friends
+### Step 1.02: Enter, Pursued by a Memory
 - Location: Colter camp.
-- Prerequisites: Complete previous mission.
-- Why now: Mandatory and first mission where speed + precision stack together.
-- Gold requirements: Fast Kieran capture, multi-kill Dead Eye, accuracy. See `docs/04-gold-medal-methodology.md#old-friends`.
-- Rewards/progress impact: story progression.
+- Prerequisites: Step 1.01.
+- Gold: `docs/04-gold-medal-methodology.md#enter-pursued-by-a-memory`.
+- Progress impact: story progression.
 - Tips:
-  1. Sprint to Kieran immediately.
-  2. Save a full Dead Eye bar for grouped O'Driscolls.
+  1. Track wolf charge lanes before they close distance.
 
-### The Aftermath of Genesis
-- Location: Colter camp hunting tutorial.
-- Prerequisites: Complete previous mission.
-- Why now: Mandatory; starts pelt quality awareness used throughout 100% hunting tasks.
-- Gold requirements: One-arrow deer kills. See `docs/04-gold-medal-methodology.md#the-aftermath-of-genesis`.
-- Rewards/progress impact: hunting fundamentals for trapper and Master Hunter efficiency.
+### Step 1.03: Old Friends
+- Location: Colter camp.
+- Prerequisites: Step 1.02.
+- Gold: `docs/04-gold-medal-methodology.md#old-friends`.
+- Progress impact: story progression.
 - Tips:
-  1. Fully draw before every shot.
-  2. Aim upper torso for consistent one-shot kills.
+  1. Save Dead Eye for the grouped-kill objective.
 
-### Who the Hell is Leviticus Cornwall?
-- Location: Colter camp train robbery setup.
-- Prerequisites: Complete previous mission.
-- Why now: Mandatory; first heavy mixed-objective gold mission.
-- Gold requirements: Timed rescue, first-attempt lock shot, accuracy. See `docs/04-gold-medal-methodology.md#who-the-hell-is-leviticus-cornwall`.
-- Rewards/progress impact: story progression.
+### Step 1.04: The Aftermath of Genesis
+- Location: Colter camp hunt.
+- Prerequisites: Step 1.03.
+- Gold: `docs/04-gold-medal-methodology.md#the-aftermath-of-genesis`.
+- Progress impact: hunting fundamentals.
 - Tips:
-  1. Do not stop to loot.
-  2. Stabilize before lock shot instead of flicking.
+  1. Full bow draw every shot.
 
-### Eastward Bound
+### Step 1.05: Who the Hell is Leviticus Cornwall?
+- Location: Colter train sequence.
+- Prerequisites: Step 1.04.
+- Gold: `docs/04-gold-medal-methodology.md#who-the-hell-is-leviticus-cornwall`.
+- Progress impact: story progression.
+- Tips:
+  1. Skip loot; prioritize movement and clean lock shot.
+
+### Step 1.06: Eastward Bound
 - Location: Chapter transition mission.
-- Prerequisites: Complete previous mission.
-- Why now: Mandatory transition to the true 100% setup chapter.
-- Gold requirements: Time target. See `docs/04-gold-medal-methodology.md#eastward-bound`.
-- Rewards/progress impact: unlocks Chapter 2 and the real optimization window.
+- Prerequisites: Step 1.05.
+- Gold: `docs/04-gold-medal-methodology.md#eastward-bound`.
+- Progress impact: enters Chapter 2.
 - Tips:
-  1. Keep movement clean and direct.
+  1. Keep direct pacing for the timer.
 
 ---
 
-## Chapter 2 (Horseshoe Overlook): The Most Important Setup Chapter
+## Chapter 2 (Horseshoe Overlook)
 
-### Polite Society, Valentine Style
-- Location: Horseshoe Overlook to Valentine.
+### Step 2.01: Polite Society, Valentine Style
+- Location: Camp to Valentine.
 - Prerequisites: Chapter 2 start.
-- Why now: Opens Valentine flow and starts your first town loop.
-- Gold requirements: Horse return timer, Karen rescue timer, mounted headshots. See `docs/04-gold-medal-methodology.md#polite-society-valentine-style`.
-- Rewards/progress impact: opens critical town services and early shopping loop.
+- Gold: `docs/04-gold-medal-methodology.md#polite-society-valentine-style`.
+- Progress impact: opens Valentine flow.
 - Tips:
-  1. Route straight to Karen event.
-  2. Use Dead Eye early for mounted headshots.
+  1. Trigger Karen rescue quickly.
 
-### Americans at Rest
+### Step 2.02: Americans at Rest
 - Location: Valentine saloon.
-- Prerequisites: Progress chapter opener missions.
-- Why now: Fast mandatory mission and clean melee objective training.
-- Gold requirements: Fight timer, total mission timer, melee hit count. See `docs/04-gold-medal-methodology.md#americans-at-rest`.
-- Rewards/progress impact: story progression.
+- Prerequisites: Step 2.01.
+- Gold: `docs/04-gold-medal-methodology.md#americans-at-rest`.
+- Progress impact: required story progression.
 - Tips:
-  1. Stay in Tommy's face and keep pressure.
+  1. Stay aggressive in melee to protect timer.
 
-### Exit Pursued by a Bruised Ego
-- Location: Hosea at camp.
-- Prerequisites: Early Chapter 2 mission availability.
-- Why now: Unlocks stable and hunting economy flow.
-- Gold requirements: Bear-tracking timer and fish-shooting target. See `docs/04-gold-medal-methodology.md#exit-pursued-by-a-bruised-ego`.
-- Rewards/progress impact: stable access and improved early mobility planning.
+### Step 2.03: Exit Pursued by a Bruised Ego
+- Location: Hosea marker at camp.
+- Prerequisites: Step 2.02.
+- Gold: `docs/04-gold-medal-methodology.md#exit-pursued-by-a-bruised-ego`.
+- Progress impact: stable and hunting economy unlock.
 - Tips:
-  1. This is a top-priority unlock mission; run it early.
+  1. This mission is early on purpose for route efficiency.
 
-### Paying a Social Call
-- Location: Kieran camp marker.
-- Prerequisites: Early Chapter 2 progression.
-- Why now: Opens combat-heavy flow and sidearm practice for gold runs.
-- Gold requirements: Sidearm-only condition, timer, accuracy. See `docs/04-gold-medal-methodology.md#paying-a-social-call`.
-- Rewards/progress impact: story progression.
+### Step 2.04: Paying a Social Call
+- Location: Kieran marker.
+- Prerequisites: Step 2.03.
+- Gold: `docs/04-gold-medal-methodology.md#paying-a-social-call`.
+- Progress impact: story progression.
 - Tips:
-  1. Stay committed to pistols/revolvers to avoid invalidating objective.
+  1. Stay on sidearms for objective integrity.
 
-### A Quiet Time
-- Location: Valentine with Javier.
-- Prerequisites: Progress chapter sequence.
-- Why now: Fast mission that clears camp progression gates.
-- Gold requirements: Avoid arrest route. See `docs/04-gold-medal-methodology.md#a-quiet-time`.
-- Rewards/progress impact: story progression.
+### Step 2.05: A Quiet Time
+- Location: Javier in Valentine.
+- Prerequisites: Step 2.04.
+- Gold: `docs/04-gold-medal-methodology.md#a-quiet-time`.
+- Progress impact: story progression.
 - Tips:
-  1. Follow Javier immediately during escape segments.
+  1. Follow Javier immediately in escape segments.
 
-### Who is Not Without Sin
+### Step 2.06: Who is Not Without Sin
 - Location: Reverend marker.
-- Prerequisites: Early Chapter 2 progression.
-- Why now: Clears another gate while still keeping chapter pace high.
-- Gold requirements: Win race back to camp. See `docs/04-gold-medal-methodology.md#who-is-not-without-sin`.
-- Rewards/progress impact: story progression.
+- Prerequisites: Step 2.05.
+- Gold: `docs/04-gold-medal-methodology.md#who-is-not-without-sin`.
+- Progress impact: story progression.
 - Tips:
-  1. Use measured horse stamina bursts, not full drain.
+  1. Use controlled stamina bursts in the race.
 
-### A Fisher of Men
+### Step 2.07: A Fisher of Men
 - Location: Abigail and Jack at camp.
-- Prerequisites: Chapter 2 mission sequence.
-- Why now: This unlocks fishing, which unlocks Survivalist and legendary fish planning.
-- Gold requirements: Perfect button input while reeling. See `docs/04-gold-medal-methodology.md#a-fisher-of-men`.
-- Rewards/progress impact: major system unlock for multiple 100% lines.
+- Prerequisites: Step 2.06.
+- Gold: `docs/04-gold-medal-methodology.md#a-fisher-of-men`.
+- Progress impact: fishing unlock for Survivalist and legendary fish lines.
 - Tips:
-  1. Slow input pace and avoid mash mistakes.
+  1. Slow reel inputs to avoid input mistakes.
 
-### The Spines of America
-- Location: Hosea at camp.
-- Prerequisites: Chapter 2 sequence progress.
-- Why now: Opens wagon-fence loop and Bandit challenge efficiency.
-- Gold requirements: Fast coach theft/delivery. See `docs/04-gold-medal-methodology.md#the-spines-of-america`.
-- Rewards/progress impact: major economy and challenge overlap unlock.
+### Step 2.08: The Spines of America
+- Location: Hosea marker.
+- Prerequisites: Step 2.07.
+- Gold: `docs/04-gold-medal-methodology.md#the-spines-of-america`.
+- Progress impact: wagon fence loop unlock.
 - Tips:
-  1. Commit to immediate extraction after the theft starts.
+  1. Immediate extraction route after theft start.
 
-### Money Lending and Other Sins I
-- Location: Strauss at camp.
-- Prerequisites: Chapter 2 progression.
-- Why now: Required chain progression and early no-damage combat discipline.
-- Gold requirements: Wrobel debt collection without damage. See `docs/04-gold-medal-methodology.md#money-lending-and-other-sins-i`.
-- Rewards/progress impact: story progression.
+### Step 2.09: Money Lending and Other Sins I
+- Location: Strauss marker.
+- Prerequisites: Step 2.08.
+- Gold: `docs/04-gold-medal-methodology.md#money-lending-and-other-sins-i`.
+- Progress impact: required debt chain progression.
 - Tips:
-  1. Be decisive indoors; prolonged scuffles increase risk.
+  1. Minimize melee exposure indoors.
 
-### The Sheep and the Goats
+### Step 2.10: We Loved Once and True I
+- Location: Mary letter chain.
+- Prerequisites: Step 2.09.
+- Gold: `docs/04-gold-medal-methodology.md#we-loved-once-and-true-i`.
+- Progress impact: keeps chapter journal clean.
+- Tips:
+  1. Complete immediately when available.
+
+### Step 2.11: Pouring Forth Oil I
+- Location: John/Abigail camp chain.
+- Prerequisites: Step 2.10.
+- Gold: `docs/04-gold-medal-methodology.md#pouring-forth-oil-i`.
+- Progress impact: train-heist chain setup.
+- Tips:
+  1. Resolve peacefully objective route.
+
+### Step 2.12: Pouring Forth Oil II
+- Location: John marker.
+- Prerequisites: Step 2.11.
+- Gold: `docs/04-gold-medal-methodology.md#pouring-forth-oil-ii`.
+- Progress impact: advances heist setup.
+- Tips:
+  1. Keep wagon path clean and direct.
+
+### Step 2.13: The Sheep and the Goats
 - Location: John in Valentine.
-- Prerequisites: Chapter 2 story chain.
-- Why now: Final major Chapter 2 gate before transition setup.
-- Gold requirements: headshots, accuracy, no health items. See `docs/04-gold-medal-methodology.md#the-sheep-and-the-goats`.
-- Rewards/progress impact: Chapter 2 closing progression.
+- Prerequisites: Step 2.12.
+- Gold: `docs/04-gold-medal-methodology.md#the-sheep-and-the-goats`.
+- Progress impact: major chapter gate.
 - Tips:
-  1. This mission is a good benchmark for your gold combat consistency.
+  1. Headshot pacing and no-heal discipline.
 
-### A Strange Kindness
-- Location: Dutch at camp.
-- Prerequisites: Complete major Chapter 2 chain beats.
-- Why now: Last transition into Chapter 3.
-- Gold requirements: timer objective. See `docs/04-gold-medal-methodology.md#a-strange-kindness`.
-- Rewards/progress impact: chapter transition.
+### Step 2.14: An American Pastoral Scene
+- Location: Micah chain.
+- Prerequisites: Step 2.13.
+- Gold: `docs/04-gold-medal-methodology.md#an-american-pastoral-scene`.
+- Progress impact: story progression.
 - Tips:
-  1. Skip all optional movement and keep mission pace high.
+  1. Avoid speculative shots; preserve accuracy.
 
-### Pouring Forth Oil I
-- Location: John/Abigail chain at camp.
-- Prerequisites: Early-mid Chapter 2 progression.
-- Why now: starts train-heist setup chain and unlocks follow-up missions.
-- Gold requirements: `docs/04-gold-medal-methodology.md#pouring-forth-oil-i`.
-- Rewards/progress impact: required chain progression for chapter completion.
-- Tips:
-  1. Run this early enough to avoid stacking all oil-chain parts at chapter end.
-
-### We Loved Once and True I
-- Location: Mary Linton letter chain.
-- Prerequisites: Letter availability in camp.
-- Why now: quick mission that should be cleared immediately when available.
-- Gold requirements: `docs/04-gold-medal-methodology.md#we-loved-once-and-true-i`.
-- Rewards/progress impact: keeps chapter journal clean and progression smooth.
-- Tips:
-  1. Accept and complete same day to avoid backlog.
-
-### Pouring Forth Oil II
-- Location: John at camp.
-- Prerequisites: complete `Pouring Forth Oil I`.
-- Why now: continues train-heist preparation sequence.
-- Gold requirements: `docs/04-gold-medal-methodology.md#pouring-forth-oil-ii`.
-- Rewards/progress impact: unlocks final oil-chain mission setup.
-- Tips:
-  1. Prioritize clean driving line for timer objective.
-
-### An American Pastoral Scene
-- Location: Micah story chain.
-- Prerequisites: Chapter 2 mid-late progression.
-- Why now: required chapter mission with strict combat medal checks.
-- Gold requirements: `docs/04-gold-medal-methodology.md#an-american-pastoral-scene`.
-- Rewards/progress impact: key story progression beat.
-- Tips:
-  1. Keep shot discipline high for combined time and accuracy pressure.
-
-### The First Shall Be Last
+### Step 2.15: The First Shall Be Last
 - Location: Javier rescue chain.
-- Prerequisites: Chapter 2 mission unlock progression.
-- Why now: required chapter mission and long-scope practice for later golds.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-first-shall-be-last`.
-- Rewards/progress impact: chapter story progression.
+- Prerequisites: Step 2.14.
+- Gold: `docs/04-gold-medal-methodology.md#the-first-shall-be-last`.
+- Progress impact: story progression.
 - Tips:
-  1. Take deliberate scoped headshots and avoid low-value shots.
+  1. Deliberate scoped headshots only.
 
-### Blessed are the Meek?
+### Step 2.16: Blessed are the Meek?
 - Location: Micah jailbreak chain.
-- Prerequisites: late Chapter 2 progression.
-- Why now: required chapter mission and one of the harder Chapter 2 gold checks.
-- Gold requirements: `docs/04-gold-medal-methodology.md#blessed-are-the-meek`.
-- Rewards/progress impact: unlocks final chapter route state.
+- Prerequisites: Step 2.15.
+- Gold: `docs/04-gold-medal-methodology.md#blessed-are-the-meek`.
+- Progress impact: story progression.
 - Tips:
-  1. Plan dynamite throw around enemy clustering before committing.
+  1. Set up the multi-kill dynamite objective deliberately.
 
-### Pouring Forth Oil IV
+### Step 2.17: Pouring Forth Oil IV
 - Location: train robbery execution.
-- Prerequisites: `Pouring Forth Oil` chain progression.
-- Why now: closes oil chain and finalizes Chapter 2 mission obligations.
-- Gold requirements: `docs/04-gold-medal-methodology.md#pouring-forth-oil-iv`.
-- Rewards/progress impact: wraps key chapter chain before transition.
+- Prerequisites: Step 2.16.
+- Gold: `docs/04-gold-medal-methodology.md#pouring-forth-oil-iv`.
+- Progress impact: closes oil chain.
 - Tips:
-  1. Eliminate mounted guards quickly to avoid failed objective cascade.
+  1. Prioritize mounted guards before Sean shoots.
 
-### Chapter 2 side-content block A: Start all 9 challenge categories now
-- Location: Heartlands, Valentine, Dakota River, and nearby roads.
-- Prerequisites: Chapter 2 free roam + fishing unlocked for Survivalist.
-- Why now: Delaying challenge onboarding creates late-game grind spikes.
-- Required starts in this chapter:
-  1. Master Hunter 1 (skin 3 deer) around Heartlands.
-  2. Horseman 1 (kill 5 rabbits from horseback) in open grasslands.
-  3. Sharpshooter 1 (kill 3 flying birds) near river and plains.
-  4. Survivalist 1 (catch 3 Bluegill) immediately after fishing unlock.
-  5. Bandit 1 (rob 5 townsfolk) on roads outside dense law zones.
-  6. Explorer 1 (find first treasure map).
-  7. Gambler 1 (win poker hands in Valentine).
-  8. Herbalist 1 (pick 6 Yarrow near camp fields).
-  9. Weapons Expert 1 (knife kills on isolated enemies).
-- Rewards/progress impact: keeps 90-challenge completion on schedule.
+### Step 2.18: Chapter 2 Mandatory Side-Checkpoint
+- Location: Heartlands, Valentine, Dakota River, New Hanover starter loops.
+- Prerequisites: Step 2.17 completed.
+- Progress impact: this prevents late-game backlog.
+- Must complete now:
+  1. Start all 9 challenge categories and complete rank 1 in each.
+  2. Specifically complete `Master Hunter 1` now (skin 3 deer).
+  3. Start `A Test of Faith`, `Geology for Beginners`, and `Smoking and Other Hobbies`.
+  4. Start legendary fish line setup (special lures + first catches route planning).
+  5. Complete misc one-offs: one bath, table game progress start, one show if available.
 - Tips:
-  1. Use `docs/07-challenges-roadmap.md` for rank-by-rank routing.
+  1. Do not launch Step 2.19 until this checkpoint is complete.
 
-### Chapter 2 side-content block B: Start long-tail collectibles immediately
-- Location: New Hanover and nearby regions.
-- Prerequisites: Free roam access in Chapter 2.
-- Why now: These are long-tail objectives and should begin early.
-- Do now:
-  1. Start `A Test of Faith` (dinosaur bones).
-  2. Start `Geology for Beginners` (rock carvings).
-  3. Start `Smoking and Other Hobbies` (cigarette cards).
-  4. Start dreamcatcher route and at least one point of interest.
-  5. Start legendary fish planning after fishing unlock.
-- Rewards/progress impact: prevents epilogue-only backlogs.
+### Step 2.19: A Strange Kindness (Chapter Transition Trigger)
+- Location: Dutch marker at camp.
+- Prerequisites: Step 2.18 complete.
+- Gold: `docs/04-gold-medal-methodology.md#a-strange-kindness`.
+- Progress impact: enters Chapter 3.
 - Tips:
-  1. Do not hard-grind everything now, but always progress when nearby.
-
-### Chapter 2 side-content block C: Clear low-friction misc requirements early
-- Location: Valentine and nearby towns.
-- Prerequisites: Town access.
-- Why now: Remove trivial clutter from late-game cleanup.
-- Do now:
-  1. Take one bath.
-  2. Play available table games.
-  3. Watch one show when passing a theater town.
-- Rewards/progress impact: misc category progress done early.
-- Tips:
-  1. Treat this as a single town-loop errand block.
+  1. This mission is intentionally last in Chapter 2.
 
 ---
 
-## Chapter 3 (Clemens Point): Economy Expansion + Midgame Parallelization
+## Chapter 3 (Clemens Point)
 
-### Story missions to prioritize early in Chapter 3
-- Location: Rhodes and camp chains.
+### Step 3.01: The New South
+- Location: Rhodes perimeter.
 - Prerequisites: Chapter 3 start.
-- Why now: These missions open horse fence flow and maintain clean progression pacing.
-- Priority order:
-  1. `The New South`
-  2. `Further Questions of Female Suffrage`
-  3. `American Distillation`
-  4. `An Honest Mistake`
-  5. `Preaching Forgiveness as He Went`
-  6. `Sodom? Back to Gomorrah`
-- Gold requirements: see mission-specific entries in `docs/04-gold-medal-methodology.md#chapter-3`.
-- Rewards/progress impact: keeps chapter progression while preserving side-content windows.
+- Gold: `docs/04-gold-medal-methodology.md#the-new-south`.
+- Progress impact: opens chapter flow.
 - Tips:
-  1. Keep story pace steady, but do side loops between missions instead of rushing chapter clear.
+  1. Keep timer pace clean.
 
-### The New South
-- Location: Rhodes perimeter and camp mission flow.
-- Prerequisites: Chapter 3 start.
-- Why now: first Chapter 3 progression gate and fast setup mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-new-south`.
-- Rewards/progress impact: unlocks early chapter pacing for Rhodes loops.
+### Step 3.02: Further Questions of Female Suffrage
+- Location: Camp/Rhodes.
+- Prerequisites: Step 3.01.
+- Gold: `docs/04-gold-medal-methodology.md#further-questions-of-female-suffrage`.
+- Progress impact: story progression.
 - Tips:
-  1. Maintain pace for timer medal and avoid idle dialogue drift.
+  1. Fast-clear mission between larger beats.
 
-### Further Questions of Female Suffrage
-- Location: Camp and Rhodes area.
-- Prerequisites: Complete `The New South`.
-- Why now: quick chain progression that keeps chapter momentum high.
-- Gold requirements: `docs/04-gold-medal-methodology.md#further-questions-of-female-suffrage`.
-- Rewards/progress impact: clears a clean mission gate with low travel overhead.
+### Step 3.03: American Distillation
+- Location: Lemoyne chase routes.
+- Prerequisites: Step 3.02.
+- Gold: `docs/04-gold-medal-methodology.md#american-distillation`.
+- Progress impact: story progression.
 - Tips:
-  1. Treat this as a fast clear mission between side loops.
+  1. Ride line efficiency first, combat second.
 
-### American Distillation
-- Location: Lemoyne moonshine operation routes.
-- Prerequisites: Chapter 3 mission progression.
-- Why now: one of the higher-pressure Chapter 3 gold runs, better done while fresh.
-- Gold requirements: `docs/04-gold-medal-methodology.md#american-distillation`.
-- Rewards/progress impact: important chapter progression beat.
+### Step 3.04: An Honest Mistake
+- Location: robbery chain.
+- Prerequisites: Step 3.03.
+- Gold: `docs/04-gold-medal-methodology.md#an-honest-mistake`.
+- Progress impact: story progression.
 - Tips:
-  1. Prioritize chase line efficiency and shot discipline.
+  1. No-heal objective over aggression.
 
-### An Honest Mistake
-- Location: Camp-led robbery chain.
-- Prerequisites: Continue Chapter 3 story flow.
-- Why now: keeps chapter chain moving without heavy unlock dependency.
-- Gold requirements: `docs/04-gold-medal-methodology.md#an-honest-mistake`.
-- Rewards/progress impact: progression stability before heavier missions.
-- Tips:
-  1. Play conservative to secure no-health-item objective.
-
-### Preaching Forgiveness as He Went
+### Step 3.05: Preaching Forgiveness as He Went
 - Location: Lemoyne combat route.
-- Prerequisites: Chapter 3 progression.
-- Why now: combines stealth and speed practice that helps later gold attempts.
-- Gold requirements: `docs/04-gold-medal-methodology.md#preaching-forgiveness-as-he-went`.
-- Rewards/progress impact: unlocks next chain beats.
+- Prerequisites: Step 3.04.
+- Gold: `docs/04-gold-medal-methodology.md#preaching-forgiveness-as-he-went`.
+- Progress impact: story progression.
 - Tips:
-  1. Commit to stealth segment discipline before open combat begins.
+  1. Keep stealth clean before full combat.
 
-### Sodom? Back to Gomorrah
+### Step 3.06: Sodom? Back to Gomorrah
 - Location: Valentine bank robbery.
-- Prerequisites: Chapter 3 story progression to bank chain.
-- Why now: chapter climax setup and major mission gate.
-- Gold requirements: `docs/04-gold-medal-methodology.md#sodom-back-to-gomorrah`.
-- Rewards/progress impact: pushes chapter into final acts.
+- Prerequisites: Step 3.05.
+- Gold: `docs/04-gold-medal-methodology.md#sodom-back-to-gomorrah`.
+- Progress impact: chapter escalation.
 - Tips:
-  1. Vault interaction speed is critical for medal consistency.
+  1. Prioritize vault interaction speed.
 
-### Magicians for Sport
-- Location: Trelawny rescue mission line.
-- Prerequisites: Chapter 3 mid-late progression.
-- Why now: required mission before final chapter collapse.
-- Gold requirements: `docs/04-gold-medal-methodology.md#magicians-for-sport`.
-- Rewards/progress impact: progression into closing chapter acts.
+### Step 3.07: Magicians for Sport
+- Location: Trelawny rescue line.
+- Prerequisites: Step 3.06.
+- Gold: `docs/04-gold-medal-methodology.md#magicians-for-sport`.
+- Progress impact: story progression.
 - Tips:
-  1. Keep pace high and avoid unnecessary combat delays.
+  1. Push route pace, skip dead engagements.
 
-### Friends in Very Low Places
-- Location: stagecoach infiltration chain.
-- Prerequisites: continue Chapter 3 progression.
-- Why now: stealth-focused requirement before larger action beats.
-- Gold requirements: `docs/04-gold-medal-methodology.md#friends-in-very-low-places`.
-- Rewards/progress impact: unlocks next chapter missions.
+### Step 3.08: Friends in Very Low Places
+- Location: stagecoach infiltration.
+- Prerequisites: Step 3.07.
+- Gold: `docs/04-gold-medal-methodology.md#friends-in-very-low-places`.
+- Progress impact: story progression.
 - Tips:
-  1. Commit to stealth and avoid alerting guards.
+  1. Do not break stealth sequence.
 
-### Horse Flesh for Dinner
-- Location: horse theft and delivery route.
-- Prerequisites: late Chapter 3 story progression.
-- Why now: required chapter mission with timer pressure.
-- Gold requirements: `docs/04-gold-medal-methodology.md#horse-flesh-for-dinner`.
-- Rewards/progress impact: advances chapter toward final conflict.
+### Step 3.09: Horse Flesh for Dinner
+- Location: horse theft route.
+- Prerequisites: Step 3.08.
+- Gold: `docs/04-gold-medal-methodology.md#horse-flesh-for-dinner`.
+- Progress impact: story progression.
 - Tips:
-  1. Keep horse handling clean and avoid split herd chaos.
+  1. Keep herd consolidated.
 
-### The Fine Joys of Tobacco
-- Location: Gray plantation sabotage route.
-- Prerequisites: continue chapter mission chain.
-- Why now: critical pre-climax mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-fine-joys-of-tobacco`.
-- Rewards/progress impact: pushes chapter into final escalation.
+### Step 3.10: The Fine Joys of Tobacco
+- Location: Gray sabotage route.
+- Prerequisites: Step 3.09.
+- Gold: `docs/04-gold-medal-methodology.md#the-fine-joys-of-tobacco`.
+- Progress impact: story progression.
 - Tips:
-  1. Open with stealth precision before full combat starts.
+  1. Stealth start for cleaner medal consistency.
 
-### Horsemen, Apocalypses
-- Location: Rhodes climax chain.
-- Prerequisites: late chapter progression.
-- Why now: required mission in end-of-chapter sequence.
-- Gold requirements: `docs/04-gold-medal-methodology.md#horsemen-apocalypses`.
-- Rewards/progress impact: locks in final chapter act transition.
+### Step 3.11: Horsemen, Apocalypses
+- Location: Rhodes climax line.
+- Prerequisites: Step 3.10.
+- Gold: `docs/04-gold-medal-methodology.md#horsemen-apocalypses`.
+- Progress impact: story progression.
 - Tips:
-  1. Preserve no-heal condition with disciplined mounted movement.
+  1. Mounted cover rhythm protects no-heal objective.
 
-### Advertising, the New American Art I
+### Step 3.12: Advertising, the New American Art I
 - Location: Hosea mission chain.
-- Prerequisites: Chapter 3 progression.
-- Why now: fast mission that supports chapter pacing.
-- Gold requirements: `docs/04-gold-medal-methodology.md#advertising-the-new-american-art-i`.
-- Rewards/progress impact: chain setup for part II.
+- Prerequisites: Step 3.11.
+- Gold: `docs/04-gold-medal-methodology.md#advertising-the-new-american-art-i`.
+- Progress impact: chain setup.
 - Tips:
-  1. Keep route movement direct for timer objective.
+  1. Keep timer movement direct.
 
-### Advertising, the New American Art II
-- Location: follow-up mission chain.
-- Prerequisites: complete part I.
-- Why now: continuation mission before chapter closure.
-- Gold requirements: `docs/04-gold-medal-methodology.md#advertising-the-new-american-art-ii`.
-- Rewards/progress impact: completes mission chain and chapter progression.
+### Step 3.13: Advertising, the New American Art II
+- Location: follow-up chain.
+- Prerequisites: Step 3.12.
+- Gold: `docs/04-gold-medal-methodology.md#advertising-the-new-american-art-ii`.
+- Progress impact: story progression.
 - Tips:
-  1. Prioritize accuracy objective by reducing speculative shots.
+  1. Shoot less for easier accuracy threshold.
 
-### The Course of True Love III
+### Step 3.14: The Course of True Love III
 - Location: Gray/Braithwaite line.
-- Prerequisites: chain availability in Chapter 3.
-- Why now: quick mission best cleared immediately when available.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-course-of-true-love-iii`.
-- Rewards/progress impact: clears side-story chain clutter.
+- Prerequisites: Step 3.13.
+- Gold: `docs/04-gold-medal-methodology.md#the-course-of-true-love-iii`.
+- Progress impact: clears chain clutter.
 - Tips:
-  1. Run as a pure speed mission.
+  1. Treat as pure pace mission.
 
-### Blood Feuds, Ancient and Modern
+### Step 3.15: Chapter 3 Mandatory Side-Checkpoint
+- Location: Rhodes, Valentine, Strawberry, Saint Denis, Lemoyne roads.
+- Prerequisites: Step 3.14 complete.
+- Progress impact: locks in midgame completion momentum.
+- Must complete now:
+  1. Finish the 5 bounty requirement completely.
+  2. Push challenge categories to mid ranks (target rank 4-5 across most categories).
+  3. Continue chance encounters and confirm at least steady tracker movement.
+  4. Continue bones/carvings/cards routes during travel.
+- Tips:
+  1. Do not launch Step 3.16 until this checkpoint is done.
+
+### Step 3.16: Blood Feuds, Ancient and Modern
 - Location: Braithwaite Manor assault.
-- Prerequisites: final chapter chain progression.
-- Why now: mandatory high-intensity climax mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#blood-feuds-ancient-and-modern`.
-- Rewards/progress impact: final turn into chapter closure.
+- Prerequisites: Step 3.15 complete.
+- Gold: `docs/04-gold-medal-methodology.md#blood-feuds-ancient-and-modern`.
+- Progress impact: final chapter sequence starts.
 - Tips:
-  1. Use Dead Eye for controlled headshot farming.
+  1. Dead Eye headshot chaining for medal pace.
 
-### The Battle of Shady Belle
+### Step 3.17: The Battle of Shady Belle (Chapter Transition Trigger)
 - Location: Shady Belle takeover.
-- Prerequisites: complete Braithwaite climax chain.
-- Why now: Chapter 3 final mission and transition into Chapter 4 state.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-battle-of-shady-belle`.
-- Rewards/progress impact: chapter transition to Saint Denis phase.
+- Prerequisites: Step 3.16.
+- Gold: `docs/04-gold-medal-methodology.md#the-battle-of-shady-belle`.
+- Progress impact: enters Chapter 4.
 - Tips:
-  1. Keep repeater cadence at head level for faster kill chains.
-
-### Chapter 3 side-content block A: Finish bounty requirement (5 total)
-- Location: Valentine, Rhodes, Strawberry, Saint Denis boards.
-- Prerequisites: Poster availability at sheriff offices.
-- Why now: Bounties are easy to stack while Chapter 3 travel routes are active.
-- Rewards/progress impact: completes one full 100% requirement line.
-- Tips:
-  1. Do not wait for specific poster RNG; rotate towns.
-
-### Chapter 3 side-content block B: Push challenge ranks into mid tiers
-- Location: Region-dependent by challenge.
-- Prerequisites: All categories started in Chapter 2.
-- Why now: Mid ranks are fastest while east/central map travel is constant.
-- Targets by end of Chapter 3:
-  1. Most categories at rank 3-5.
-  2. Bandit and Horseman actively progressing through fence unlock synergy.
-- Rewards/progress impact: prevents Chapter 6 burnout.
-- Tips:
-  1. Rotate categories every session.
-
-### Chapter 3 side-content block C: Maintain chance encounters and ambush progress
-- Location: Roads in Lemoyne, New Hanover, Roanoke.
-- Prerequisites: None.
-- Why now: These are naturally completed while you are still traveling overland.
-- Rewards/progress impact: chance encounter and ambush requirements close passively.
-- Tips:
-  1. Avoid overusing fast travel until chance-encounter counter is healthy.
+  1. This mission is intentionally last in Chapter 3.
 
 ---
 
-## Chapter 4 (Shady Belle / Saint Denis): Exotics Window + Urban Cleanup
+## Chapter 4 (Shady Belle / Saint Denis)
 
-### Story missions to prioritize in first half of Chapter 4
-- Location: Saint Denis story hub.
-- Prerequisites: Chapter 4 start.
-- Why now: Opens city-based content and sets up heavy side-content overlap.
-- Priority order:
-  1. `The Joys of Civilization`
-  2. `Angelo Bronte, a Man of Honor`
-  3. `No, No and Thrice, No`
-  4. `Gilded Cage`
-  5. `American Fathers I`
-- Gold requirements: see `docs/04-gold-medal-methodology.md#chapter-4`.
-- Rewards/progress impact: unlocks/expands Saint Denis activity density.
-- Tips:
-  1. Pair each mission run with a Saint Denis side-content sweep before leaving the city.
-
-### The Joys of Civilization
-- Location: Saint Denis city center.
-- Prerequisites: Chapter 4 start.
-- Why now: opens city cadence and smooths transition into Saint Denis-heavy routing.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-joys-of-civilization`.
-- Rewards/progress impact: early Chapter 4 progress.
-- Tips:
-  1. Sprint transitions to satisfy timer objective.
-
-### Angelo Bronte, a Man of Honor
-- Location: Saint Denis and cemetery operation.
-- Prerequisites: Early Chapter 4 progression.
-- Why now: key mission gate with strict accuracy/headshot gold checks.
-- Gold requirements: `docs/04-gold-medal-methodology.md#angelo-bronte-a-man-of-honor`.
-- Rewards/progress impact: major chapter progression.
-- Tips:
-  1. Prioritize high-confidence shots to protect 90% accuracy.
-
-### No, No and Thrice, No
-- Location: Saint Denis (Mary chain).
-- Prerequisites: Chapter 4 mission availability.
-- Why now: efficient low-friction mission between combat-heavy segments.
-- Gold requirements: `docs/04-gold-medal-methodology.md#no-no-and-thrice-no`.
-- Rewards/progress impact: keeps chapter sequence clean.
-- Tips:
-  1. Run it in one direct pass with no route detours.
-
-### Gilded Cage
-- Location: Saint Denis mayor's party.
-- Prerequisites: Chapter 4 progression.
-- Why now: required chain gate with stealth/tail objective.
-- Gold requirements: `docs/04-gold-medal-methodology.md#gilded-cage`.
-- Rewards/progress impact: unlocks downstream chapter beats.
-- Tips:
-  1. Maintain trailing distance to avoid detection failures.
-
-### American Fathers I
-- Location: Saint Denis/Wapiti linked chain.
-- Prerequisites: Continue Chapter 4 story.
-- Why now: this keeps chapter unlocks moving before late-stage missions.
-- Gold requirements: `docs/04-gold-medal-methodology.md#american-fathers-i`.
-- Rewards/progress impact: opens associated narrative progression.
-- Tips:
-  1. Keep pace high; this is mainly a speed execution run.
-
-### Chapter 4 side-content block A: Start `Duchesses and Other Animals` immediately
-- Location: Algernon Wasp in Saint Denis (after unlock conditions).
-- Prerequisites: Chapter 4 progression unlock.
-- Why now: Exotics is one of the most painful late-game tasks if delayed.
-- Rewards/progress impact: required collectible line for 100%.
-- Tips:
-  1. Pre-collect feathers and eggs while moving through Bayou/Saint Denis region.
-  2. Bank materials before each request stage.
-
-### Chapter 4 side-content block B: City-based misc and interaction cleanup
+### Step 4.01: The Joys of Civilization
 - Location: Saint Denis.
-- Prerequisites: City access.
-- Why now: Dense urban tasks are cheapest to batch now.
-- Do now:
-  1. Ranter/raver/campaigner interactions.
-  2. Theater/show check if still missing.
-  3. Table game location cleanup.
-- Rewards/progress impact: completes multiple misc lines with minimal travel.
+- Prerequisites: Chapter 4 start.
+- Gold: `docs/04-gold-medal-methodology.md#the-joys-of-civilization`.
+- Progress impact: city-phase entry.
 - Tips:
-  1. Run this as one dedicated city session.
+  1. Sprint transitions for timer reliability.
 
-### Story missions to close Chapter 4
-- Location: Saint Denis endgame chain.
-- Prerequisites: Continue chapter line.
-- Why now: Mandatory transition and major story lock-ins.
-- Priority order:
-  1. `A Fine Night of Debauchery`
-  2. `Urban Pleasures`
-  3. `Country Pursuits`
-  4. `Revenge is a Dish Best Eaten`
-  5. `Banking, the Old American Art`
-- Gold requirements: see `docs/04-gold-medal-methodology.md#chapter-4`.
-- Rewards/progress impact: transitions game into Guarma sequence.
+### Step 4.02: Angelo Bronte, a Man of Honor
+- Location: Saint Denis/cemetery route.
+- Prerequisites: Step 4.01.
+- Gold: `docs/04-gold-medal-methodology.md#angelo-bronte-a-man-of-honor`.
+- Progress impact: story progression.
 - Tips:
-  1. Finish open Saint Denis side errands before the chapter finale sequence.
+  1. High-confidence shots to protect 90% accuracy.
 
-### A Fine Night of Debauchery
-- Location: Saint Denis riverboat sequence.
-- Prerequisites: Mid Chapter 4 progression.
-- Why now: stealth-heavy mission that is easier before fatigue sets in.
-- Gold requirements: `docs/04-gold-medal-methodology.md#a-fine-night-of-debauchery`.
-- Rewards/progress impact: major chapter advancement.
+### Step 4.03: No, No and Thrice, No
+- Location: Saint Denis Mary chain.
+- Prerequisites: Step 4.02.
+- Gold: `docs/04-gold-medal-methodology.md#no-no-and-thrice-no`.
+- Progress impact: story progression.
 - Tips:
-  1. Route stealth first; avoid opportunistic kills that break medal condition.
+  1. Keep route direct and uninterrupted.
 
-### Urban Pleasures
-- Location: Saint Denis city chase/combat line.
-- Prerequisites: Continue Chapter 4 chain.
-- Why now: keeps chapter momentum and pushes toward finale missions.
-- Gold requirements: `docs/04-gold-medal-methodology.md#urban-pleasures`.
-- Rewards/progress impact: progression toward end-of-chapter lock-ins.
+### Step 4.04: Gilded Cage
+- Location: Saint Denis mayor event.
+- Prerequisites: Step 4.03.
+- Gold: `docs/04-gold-medal-methodology.md#gilded-cage`.
+- Progress impact: story progression.
 - Tips:
-  1. Maintain aggressive tempo for both timer and headshot pace.
+  1. Maintain safe follow distance to avoid detection.
 
-### Country Pursuits
+### Step 4.05: American Fathers I
+- Location: Saint Denis/Wapiti chain.
+- Prerequisites: Step 4.04.
+- Gold: `docs/04-gold-medal-methodology.md#american-fathers-i`.
+- Progress impact: story progression.
+- Tips:
+  1. Execute as a speed run.
+
+### Step 4.06: Exotics Start Checkpoint (Mandatory)
+- Location: Algernon Wasp in Saint Denis + Bayou Nwa loops.
+- Prerequisites: Step 4.05 complete.
+- Progress impact: prevents endgame exotics wall.
+- Must complete now:
+  1. Start `Duchesses and Other Animals`.
+  2. Begin plume/orchid banking for active request set.
+  3. Complete Saint Denis misc interactions still pending (ranter/raver/campaigner, table games, show if missing).
+- Tips:
+  1. Do not continue story until the first exotics request stage is actively underway.
+
+### Step 4.07: A Fine Night of Debauchery
+- Location: Saint Denis riverboat.
+- Prerequisites: Step 4.06.
+- Gold: `docs/04-gold-medal-methodology.md#a-fine-night-of-debauchery`.
+- Progress impact: story progression.
+- Tips:
+  1. Preserve stealth route; no unnecessary kills.
+
+### Step 4.08: Urban Pleasures
+- Location: Saint Denis chase/combat route.
+- Prerequisites: Step 4.07.
+- Gold: `docs/04-gold-medal-methodology.md#urban-pleasures`.
+- Progress impact: story progression.
+- Tips:
+  1. Push pace while keeping headshot rhythm.
+
+### Step 4.09: Country Pursuits
 - Location: Bayou Nwa.
-- Prerequisites: Chapter 4 progression.
-- Why now: short bridge mission before final chapter closure sequence.
-- Gold requirements: `docs/04-gold-medal-methodology.md#country-pursuits`.
-- Rewards/progress impact: positions chapter for final missions.
+- Prerequisites: Step 4.08.
+- Gold: `docs/04-gold-medal-methodology.md#country-pursuits`.
+- Progress impact: story progression.
 - Tips:
-  1. Ignore non-essential interactions and keep route direct.
+  1. Ignore non-objective interactions.
 
-### Revenge is a Dish Best Eaten
-- Location: Saint Denis and Bronte chain.
-- Prerequisites: Late Chapter 4 progression.
-- Why now: pre-finale mandatory mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#revenge-is-a-dish-best-eaten`.
-- Rewards/progress impact: direct lead-in to final Chapter 4 mission.
+### Step 4.10: Revenge is a Dish Best Eaten
+- Location: Saint Denis Bronte chain.
+- Prerequisites: Step 4.09.
+- Gold: `docs/04-gold-medal-methodology.md#revenge-is-a-dish-best-eaten`.
+- Progress impact: pre-finale gate.
 - Tips:
-  1. Balance speed with conservative shooting for accuracy/no-heal requirements.
+  1. Balance timer pressure with conservative damage control.
 
-### Banking, the Old American Art
-- Location: Saint Denis bank robbery finale.
-- Prerequisites: Chapter 4 final mission gate.
-- Why now: chapter closer and forced transition trigger.
-- Gold requirements: `docs/04-gold-medal-methodology.md#banking-the-old-american-art`.
-- Rewards/progress impact: ends Chapter 4 and triggers Guarma arc.
+### Step 4.11: Chapter 4 Transition Checkpoint
+- Location: Saint Denis + Bayou routes.
+- Prerequisites: Step 4.10 complete.
+- Progress impact: reduces Guarma-return backlog.
+- Must complete now:
+  1. Continue exotics stage progress before chapter lock.
+  2. Clear any pending Saint Denis misc checklist items.
 - Tips:
-  1. Memorize safe-cracking flow and prioritize cover discipline during escape.
+  1. Do not launch Step 4.12 until this checkpoint is complete.
+
+### Step 4.12: Banking, the Old American Art (Chapter Transition Trigger)
+- Location: Saint Denis bank robbery.
+- Prerequisites: Step 4.11.
+- Gold: `docs/04-gold-medal-methodology.md#banking-the-old-american-art`.
+- Progress impact: enters Chapter 5 (Guarma arc).
+- Tips:
+  1. This mission is intentionally last in Chapter 4.
 
 ---
 
-## Chapter 5 (Guarma): Story-Only Efficiency Phase
+## Chapter 5 (Guarma)
 
-### Complete Guarma story chain in one focused push
-- Location: Guarma.
-- Prerequisites: Forced chapter transition.
-- Why now: Side completion options are limited; best approach is rapid chapter clear.
-- Mission order:
-  1. `Welcome to the New World`
-  2. `Savagery Unleashed`
-  3. `A Kind and Benevolent Despot`
-  4. `Hell Hath No Fury`
-  5. `Dear Uncle Tacitus`
-  6. `Fleeting Joy`
-  7. `That's Murfree Country`
-- Gold requirements: see `docs/04-gold-medal-methodology.md#chapter-5`.
-- Rewards/progress impact: restores full map state for final pre-epilogue setup.
-- Tips:
-  1. Do not try to force broad 100% progress in Guarma.
-
-### Welcome to the New World
-- Location: Guarma shore landing.
+### Step 5.01: Welcome to the New World
+- Location: Guarma shore.
 - Prerequisites: Chapter 4 completion.
-- Why now: forced opener mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#welcome-to-the-new-world`.
-- Rewards/progress impact: starts Guarma progression chain.
+- Gold: `docs/04-gold-medal-methodology.md#welcome-to-the-new-world`.
+- Progress impact: Guarma opener.
 - Tips:
-  1. Treat as pure pace check and keep movement continuous.
+  1. Full pace movement.
 
-### Savagery Unleashed
-- Location: Guarma combat segment.
-- Prerequisites: Continue Guarma sequence.
-- Why now: immediate chain progression.
-- Gold requirements: `docs/04-gold-medal-methodology.md#savagery-unleashed`.
-- Rewards/progress impact: unlocks next Guarma mission.
+### Step 5.02: Savagery Unleashed
+- Location: Guarma combat line.
+- Prerequisites: Step 5.01.
+- Gold: `docs/04-gold-medal-methodology.md#savagery-unleashed`.
+- Progress impact: story progression.
 - Tips:
-  1. Focus on accuracy discipline; avoid suppression spam.
+  1. Accuracy over volume of fire.
 
-### A Kind and Benevolent Despot
-- Location: Guarma camp assault route.
-- Prerequisites: Guarma progression.
-- Why now: key high-pressure mission with strict gold conditions.
-- Gold requirements: `docs/04-gold-medal-methodology.md#a-kind-and-benevolent-despot`.
-- Rewards/progress impact: advances Guarma chain quickly.
+### Step 5.03: A Kind and Benevolent Despot
+- Location: Guarma assault route.
+- Prerequisites: Step 5.02.
+- Gold: `docs/04-gold-medal-methodology.md#a-kind-and-benevolent-despot`.
+- Progress impact: story progression.
 - Tips:
-  1. Use clustered Dead Eye headshot strings for efficiency.
+  1. Clustered Dead Eye kills.
 
-### Hell Hath No Fury
-- Location: Guarma fortress defense.
-- Prerequisites: Continue Guarma story.
-- Why now: mandatory major combat set-piece.
-- Gold requirements: `docs/04-gold-medal-methodology.md#hell-hath-no-fury`.
-- Rewards/progress impact: progress toward map return.
+### Step 5.04: Hell Hath No Fury
+- Location: Guarma fort defense.
+- Prerequisites: Step 5.03.
+- Gold: `docs/04-gold-medal-methodology.md#hell-hath-no-fury`.
+- Progress impact: story progression.
 - Tips:
-  1. Keep cannon sequence clean and avoid damage spikes.
+  1. Minimize damage intake during fixed-gun sections.
 
-### Dear Uncle Tacitus
-- Location: Return-to-mainland transition.
-- Prerequisites: Guarma completion chain.
-- Why now: critical re-entry mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#dear-uncle-tacitus`.
-- Rewards/progress impact: restores core map and side-content flow.
+### Step 5.05: Dear Uncle Tacitus
+- Location: mainland return transition.
+- Prerequisites: Step 5.04.
+- Gold: `docs/04-gold-medal-methodology.md#dear-uncle-tacitus`.
+- Progress impact: restores full map phase.
 - Tips:
-  1. Straight-line objectives for timer reliability.
+  1. Straight-line execution.
 
-### Fleeting Joy
+### Step 5.06: Fleeting Joy
 - Location: Lakay defense.
-- Prerequisites: Return from Guarma.
-- Why now: required post-return mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#fleeting-joy`.
-- Rewards/progress impact: stabilizes post-Guarma story state.
+- Prerequisites: Step 5.05.
+- Gold: `docs/04-gold-medal-methodology.md#fleeting-joy`.
+- Progress impact: story progression.
 - Tips:
-  1. Reserve Dead Eye for guaranteed two-kill objective windows.
+  1. Save Dead Eye for required dual-kill windows.
 
-### That's Murfree Country
-- Location: Beaver Hollow scouting mission.
-- Prerequisites: Chapter 5 chain progression.
-- Why now: closes chapter transition into Chapter 6 phase.
-- Gold requirements: `docs/04-gold-medal-methodology.md#thats-murfree-country`.
-- Rewards/progress impact: unlocks Chapter 6 start state.
+### Step 5.07: That's Murfree Country (Chapter Transition Trigger)
+- Location: Beaver Hollow scouting.
+- Prerequisites: Step 5.06.
+- Gold: `docs/04-gold-medal-methodology.md#thats-murfree-country`.
+- Progress impact: enters Chapter 6.
 - Tips:
-  1. Keep cave route pace high and shot quality controlled.
+  1. Keep cave route fast and controlled.
 
 ---
 
-## Chapter 6 (Beaver Hollow): Pre-Epilogue Stabilization
+## Chapter 6 (Beaver Hollow)
 
-### Story missions to sequence while preserving side windows
-- Location: Beaver Hollow, Wapiti, Saint Denis, Roanoke.
+### Step 6.01: Icarus and Friends
+- Location: Saint Denis balloon route.
 - Prerequisites: Chapter 6 start.
-- Why now: You still have final opportunities to reduce epilogue cleanup workload.
-- Priority order:
-  1. `Icarus and Friends`
-  2. `Visiting Hours`
-  3. `Just a Social Call`
-  4. `A Rage Unleashed`
-  5. `Archeology for Beginners`
-  6. `Honor, Amongst Thieves`
-  7. `The Bridge to Nowhere`
-  8. `The King's Son`
-  9. `My Last Boy`
-  10. `Our Best Selves`
-  11. `Red Dead Redemption`
-- Gold requirements: see `docs/04-gold-medal-methodology.md#chapter-6`.
-- Rewards/progress impact: closes Arthur phase and prepares epilogue cleanup map.
+- Gold: `docs/04-gold-medal-methodology.md#icarus-and-friends`.
+- Progress impact: chapter progression.
 - Tips:
-  1. Between these missions, run side-content cleanup loops instead of chain-rushing.
+  1. Build headshot count early.
 
-### Icarus and Friends
-- Location: Saint Denis balloon launch chain.
-- Prerequisites: Chapter 6 start progression.
-- Why now: first major Chapter 6 mission gate.
-- Gold requirements: `docs/04-gold-medal-methodology.md#icarus-and-friends`.
-- Rewards/progress impact: opens next Chapter 6 sequence.
-- Tips:
-  1. Prioritize stable headshot windows from balloon segments.
-
-### Visiting Hours
+### Step 6.02: Visiting Hours
 - Location: Saint Denis prison break.
-- Prerequisites: Continue Chapter 6 chain.
-- Why now: required chapter progression with strict timer/no-heal pressure.
-- Gold requirements: `docs/04-gold-medal-methodology.md#visiting-hours`.
-- Rewards/progress impact: advances story toward Beaver Hollow climax.
+- Prerequisites: Step 6.01.
+- Gold: `docs/04-gold-medal-methodology.md#visiting-hours`.
+- Progress impact: chapter progression.
 - Tips:
-  1. Commit to direct route and hard-cover transitions.
+  1. Cover transitions, no overexposure.
 
-### Just a Social Call
-- Location: Beaver Hollow assault line.
-- Prerequisites: Chapter 6 progression.
-- Why now: high headshot requirement mission best attempted while focused.
-- Gold requirements: `docs/04-gold-medal-methodology.md#just-a-social-call`.
-- Rewards/progress impact: major progression beat.
+### Step 6.03: Just a Social Call
+- Location: Beaver Hollow assault.
+- Prerequisites: Step 6.02.
+- Gold: `docs/04-gold-medal-methodology.md#just-a-social-call`.
+- Progress impact: chapter progression.
 - Tips:
-  1. Use aggressive Dead Eye for early headshot count padding.
+  1. Aggressive Dead Eye headshot pacing.
 
-### A Rage Unleashed
+### Step 6.04: A Rage Unleashed
 - Location: Wapiti conflict route.
-- Prerequisites: Continue Chapter 6 chain.
-- Why now: mission gate with balanced speed/accuracy/no-heal objectives.
-- Gold requirements: `docs/04-gold-medal-methodology.md#a-rage-unleashed`.
-- Rewards/progress impact: unlocks next linked mission chain.
+- Prerequisites: Step 6.03.
+- Gold: `docs/04-gold-medal-methodology.md#a-rage-unleashed`.
+- Progress impact: chapter progression.
 - Tips:
-  1. Avoid damage trades and keep shot count low.
+  1. Do not trade damage for speed.
 
-### Archeology for Beginners
-- Location: Wapiti stealth retrieval mission.
-- Prerequisites: Chapter 6 progression.
-- Why now: stealth-focused mission that is cleaner before long combat stretches.
-- Gold requirements: `docs/04-gold-medal-methodology.md#archeology-for-beginners`.
-- Rewards/progress impact: advances Wapiti line.
+### Step 6.05: Archeology for Beginners
+- Location: Wapiti stealth route.
+- Prerequisites: Step 6.04.
+- Gold: `docs/04-gold-medal-methodology.md#archeology-for-beginners`.
+- Progress impact: chapter progression.
 - Tips:
-  1. Patience in stealth beats is faster than recovering from detection.
+  1. Stealth patience is faster than recovery from detection.
 
-### Honor, Amongst Thieves
+### Step 6.06: Honor, Amongst Thieves
 - Location: Wapiti/army camp line.
-- Prerequisites: Continue Chapter 6 chain.
-- Why now: direct continuation of stealth-heavy sequence.
-- Gold requirements: `docs/04-gold-medal-methodology.md#honor-amongst-thieves`.
-- Rewards/progress impact: opens late Chapter 6 missions.
+- Prerequisites: Step 6.05.
+- Gold: `docs/04-gold-medal-methodology.md#honor-amongst-thieves`.
+- Progress impact: chapter progression.
 - Tips:
-  1. Stay undetected through artifact recovery phase.
+  1. Keep artifact recovery undetected.
 
-### The Bridge to Nowhere
-- Location: Bridge sabotage route.
-- Prerequisites: Chapter 6 story progression.
-- Why now: fast mandatory bridge mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-bridge-to-nowhere`.
-- Rewards/progress impact: sets up final chapter run.
+### Step 6.07: The Bridge to Nowhere
+- Location: bridge sabotage route.
+- Prerequisites: Step 6.06.
+- Gold: `docs/04-gold-medal-methodology.md#the-bridge-to-nowhere`.
+- Progress impact: chapter progression.
 - Tips:
-  1. Pure speed execution; no extra movement.
+  1. Pure movement pace challenge.
 
-### The King's Son
-- Location: Eagle Flies rescue chain.
-- Prerequisites: Continue chapter progression.
-- Why now: pre-climax mission gate.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-kings-son`.
-- Rewards/progress impact: critical story progression.
+### Step 6.08: The King's Son
+- Location: Eagle Flies rescue.
+- Prerequisites: Step 6.07.
+- Gold: `docs/04-gold-medal-methodology.md#the-kings-son`.
+- Progress impact: chapter progression.
 - Tips:
-  1. Play controlled and preserve no-health-item condition.
+  1. Protect no-heal objective with conservative peeks.
 
-### My Last Boy
+### Step 6.09: My Last Boy
 - Location: Wapiti final assault.
-- Prerequisites: Late Chapter 6 progression.
-- Why now: one of the highest-pressure Chapter 6 gold missions.
-- Gold requirements: `docs/04-gold-medal-methodology.md#my-last-boy`.
-- Rewards/progress impact: direct lead-in to endgame missions.
+- Prerequisites: Step 6.08.
+- Gold: `docs/04-gold-medal-methodology.md#my-last-boy`.
+- Progress impact: pre-endgame mission.
 - Tips:
-  1. Chase headshots consistently from first encounter wave.
+  1. Headshot chain from first encounter.
 
-### Our Best Selves
-- Location: Final gang operation chain.
-- Prerequisites: Complete prior Chapter 6 mission gates.
-- Why now: endgame mission before final story closure.
-- Gold requirements: `docs/04-gold-medal-methodology.md#our-best-selves`.
-- Rewards/progress impact: sets up final chapter mission.
+### Step 6.10: Chapter 6 Mandatory Side-Checkpoint
+- Location: East/central map cleanup routes.
+- Prerequisites: Step 6.09 complete.
+- Progress impact: makes epilogue a true cleanup, not a second full run.
+- Must complete now:
+  1. Finish non-New-Austin dinosaur bones, carvings, and most legendary fish.
+  2. Push exotics to near-finish or finish.
+  3. Push hunting requests to epilogue-only remainder.
+  4. Push challenges to near-complete (leave only hard late-map ranks).
 - Tips:
-  1. Keep movement objective-driven; do not overfight side enemies.
+  1. Do not launch Step 6.11 until this checkpoint is complete.
 
-### Red Dead Redemption
+### Step 6.11: Our Best Selves
+- Location: final gang operation chain.
+- Prerequisites: Step 6.10 complete.
+- Gold: `docs/04-gold-medal-methodology.md#our-best-selves`.
+- Progress impact: chapter finale sequence start.
+- Tips:
+  1. Keep objective movement priority over side duels.
+
+### Step 6.12: Red Dead Redemption (Chapter Transition Trigger)
 - Location: Chapter 6 finale.
-- Prerequisites: Complete `Our Best Selves`.
-- Why now: mandatory chapter closure.
-- Gold requirements: `docs/04-gold-medal-methodology.md#red-dead-redemption`.
-- Rewards/progress impact: transitions to epilogue state.
+- Prerequisites: Step 6.11.
+- Gold: `docs/04-gold-medal-methodology.md#red-dead-redemption`.
+- Progress impact: enters epilogue.
 - Tips:
-  1. Survival consistency matters more than aggressive speed here.
-
-### Chapter 6 side-content block A: Finish all non-New-Austin collectibles
-- Location: East/central map regions.
-- Prerequisites: Ongoing collectible chains.
-- Why now: Leaves epilogue for map-gated tasks only.
-- Targets before chapter end:
-  1. Most rock carvings done.
-  2. Most dinosaur bones done outside New Austin.
-  3. Exotics heavily progressed or complete.
-  4. Hunting requests progressed to epilogue-gated steps only.
-- Rewards/progress impact: massive reduction of epilogue grind.
-- Tips:
-  1. Use map-layer routing and avoid single-objective travel.
-
-### Chapter 6 side-content block B: Push challenge completion near finish line
-- Location: challenge-dependent.
-- Prerequisites: mid-rank challenge progress from earlier chapters.
-- Why now: Keeps epilogue challenge work limited to true gate checks.
-- Target: enter epilogue with only late-map or high-friction ranks left.
-- Rewards/progress impact: lower final-session variance.
-- Tips:
-  1. Re-open challenge menu every session end and log exact unfinished ranks.
+  1. This mission is intentionally last in Arthur phase.
 
 ---
 
-## Epilogue Part 1 and Part 2: Surgical Final Cleanup
+## Epilogue (Part I + II + Final Cleanup)
 
-### Epilogue story chain (required for full map/state)
-- Location: Pronghorn Ranch, Beecher's Hope, Blackwater region.
-- Prerequisites: Chapter 6 completion.
-- Why now: Required to unlock final cleanup state and New Austin traversal.
-- Mission order:
-  1. Epilogue I: `The Wheel`, `Simple Pleasures`, `Farming, for Beginners`, `Old Habits`, `Jim Milton Rides, Again?`, `Fatherhood, for Beginners`, `Motherhood`, `Home Improvement for Beginners`, `An Honest Day's Labors`.
-  2. Epilogue II: `Gainful Employment`, `The Tool Box`, `Home of the Gentry?`, `A New Jerusalem`, `A Quick Favor for an Old Friend`, `Uncle's Bad Day`, `Trying Again`, `A Really Big Bastard`, `American Venom`.
-- Gold requirements: see `docs/04-gold-medal-methodology.md#epilogue-part-1` and `docs/04-gold-medal-methodology.md#epilogue-part-2`.
-- Rewards/progress impact: full post-story state for final 100% completion.
-- Tips:
-  1. Finish story chain first, then run cleanup loops.
-
-### The Wheel
+### Step E.01: The Wheel
 - Location: Pronghorn Ranch.
-- Prerequisites: Epilogue start.
-- Why now: mandatory opener for John's post-story route.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-wheel`.
-- Rewards/progress impact: starts Epilogue Part 1 progression.
-- Tips:
-  1. Keep pace high for timer consistency.
+- Prerequisites: Step 6.12.
+- Gold: `docs/04-gold-medal-methodology.md#the-wheel`.
+- Progress impact: epilogue start.
 
-### Simple Pleasures
-- Location: Pronghorn Ranch chores.
-- Prerequisites: Complete `The Wheel`.
-- Why now: direct continuation with low complexity.
-- Gold requirements: `docs/04-gold-medal-methodology.md#simple-pleasures`.
-- Rewards/progress impact: opens later epilogue missions.
-- Tips:
-  1. Optimize movement between chore prompts.
-
-### Farming, for Beginners
+### Step E.02: Simple Pleasures
 - Location: Pronghorn Ranch.
-- Prerequisites: Epilogue I progression.
-- Why now: required ranch chain mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#farming-for-beginners`.
-- Rewards/progress impact: continues epilogue narrative unlocks.
-- Tips:
-  1. Minimize idle animation downtime where possible.
+- Prerequisites: Step E.01.
+- Gold: `docs/04-gold-medal-methodology.md#simple-pleasures`.
+- Progress impact: epilogue progression.
 
-### Old Habits
-- Location: bounty/combat line in Epilogue I.
-- Prerequisites: Continue epilogue progression.
-- Why now: introduces combat pacing for John's mission set.
-- Gold requirements: `docs/04-gold-medal-methodology.md#old-habits`.
-- Rewards/progress impact: opens downstream missions.
-- Tips:
-  1. Focus on no-heal discipline and high-value shots.
+### Step E.03: Farming, for Beginners
+- Location: Pronghorn Ranch.
+- Prerequisites: Step E.02.
+- Gold: `docs/04-gold-medal-methodology.md#farming-for-beginners`.
+- Progress impact: epilogue progression.
 
-### Jim Milton Rides, Again?
-- Location: Pronghorn Ranch defense.
-- Prerequisites: Continue Epilogue I mission chain.
-- Why now: mandatory high-pressure mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#jim-milton-rides-again`.
-- Rewards/progress impact: advances Epilogue I toward closure.
-- Tips:
-  1. Blend speed with safe cover transitions.
+### Step E.04: Old Habits
+- Location: bounty/combat line.
+- Prerequisites: Step E.03.
+- Gold: `docs/04-gold-medal-methodology.md#old-habits`.
+- Progress impact: epilogue progression.
 
-### Fatherhood, for Beginners
+### Step E.05: Jim Milton Rides, Again?
+- Location: ranch defense line.
+- Prerequisites: Step E.04.
+- Gold: `docs/04-gold-medal-methodology.md#jim-milton-rides-again`.
+- Progress impact: epilogue progression.
+
+### Step E.06: Fatherhood, for Beginners
 - Location: John and Jack horse route.
-- Prerequisites: Epilogue I progression.
-- Why now: short progression mission in chain.
-- Gold requirements: `docs/04-gold-medal-methodology.md#fatherhood-for-beginners`.
-- Rewards/progress impact: unlock continuity in ranch story.
-- Tips:
-  1. Ride direct line for timer reliability.
+- Prerequisites: Step E.05.
+- Gold: `docs/04-gold-medal-methodology.md#fatherhood-for-beginners`.
+- Progress impact: epilogue progression.
 
-### Motherhood
-- Location: Pronghorn Ranch reunion segment.
-- Prerequisites: Continue Epilogue I.
-- Why now: direct progression gate.
-- Gold requirements: `docs/04-gold-medal-methodology.md#motherhood`.
-- Rewards/progress impact: leads into Beecher's Hope setup.
-- Tips:
-  1. Keep objective flow uninterrupted.
+### Step E.07: Motherhood
+- Location: Pronghorn Ranch.
+- Prerequisites: Step E.06.
+- Gold: `docs/04-gold-medal-methodology.md#motherhood`.
+- Progress impact: epilogue progression.
 
-### Home Improvement for Beginners
-- Location: Beecher's Hope building segment.
-- Prerequisites: Continue epilogue chain.
-- Why now: mandatory transition mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#home-improvement-for-beginners`.
-- Rewards/progress impact: unlocks later Beecher's Hope missions.
-- Tips:
-  1. Immediate interaction timing is required for medal.
-
-### An Honest Day's Labors
-- Location: bounty mission with Sadie.
-- Prerequisites: late Epilogue I progression.
-- Why now: closes Epilogue I sequence.
-- Gold requirements: `docs/04-gold-medal-methodology.md#an-honest-days-labors`.
-- Rewards/progress impact: transitions into Epilogue II.
-- Tips:
-  1. Prioritize accurate, low-risk combat over aggression.
-
-### Gainful Employment
-- Location: Blackwater/Sadie line.
-- Prerequisites: Epilogue II start.
-- Why now: opens final mission arc.
-- Gold requirements: `docs/04-gold-medal-methodology.md#gainful-employment`.
-- Rewards/progress impact: starts final epilogue chain.
-- Tips:
-  1. Push route pace for timer objective.
-
-### The Tool Box
-- Location: Beecher's Hope supply run.
-- Prerequisites: Epilogue II progression.
-- Why now: required build progression mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#the-tool-box`.
-- Rewards/progress impact: continues house-completion chain.
-- Tips:
-  1. Use direct travel routing; skip detours.
-
-### Home of the Gentry?
+### Step E.08: Home Improvement for Beginners
 - Location: Beecher's Hope.
-- Prerequisites: Continue Epilogue II sequence.
-- Why now: mandatory short mission gate.
-- Gold requirements: `docs/04-gold-medal-methodology.md#home-of-the-gentry`.
-- Rewards/progress impact: unlocks `A New Jerusalem`.
-- Tips:
-  1. Treat as strict timer run.
+- Prerequisites: Step E.07.
+- Gold: `docs/04-gold-medal-methodology.md#home-improvement-for-beginners`.
+- Progress impact: epilogue progression.
 
-### A New Jerusalem
-- Location: Beecher's Hope house build mission.
-- Prerequisites: Complete `Home of the Gentry?`.
-- Why now: core progression mission before final action chain.
-- Gold requirements: `docs/04-gold-medal-methodology.md#a-new-jerusalem`.
-- Rewards/progress impact: opens final sequence of epilogue missions.
-- Tips:
-  1. Keep objective transitions immediate.
+### Step E.09: An Honest Day's Labors
+- Location: Sadie bounty line.
+- Prerequisites: Step E.08.
+- Gold: `docs/04-gold-medal-methodology.md#an-honest-days-labors`.
+- Progress impact: Epilogue I completion.
 
-### A Quick Favor for an Old Friend
-- Location: Sadie chain mission.
-- Prerequisites: Late Epilogue II progression.
-- Why now: combat progression gate for final arc.
-- Gold requirements: `docs/04-gold-medal-methodology.md#a-quick-favor-for-an-old-friend`.
-- Rewards/progress impact: unlocks closing epilogue missions.
-- Tips:
-  1. Protect no-heal and accuracy objectives with careful cover rhythm.
+### Step E.10: Gainful Employment
+- Location: Blackwater/Sadie.
+- Prerequisites: Step E.09.
+- Gold: `docs/04-gold-medal-methodology.md#gainful-employment`.
+- Progress impact: Epilogue II start.
 
-### Uncle's Bad Day
-- Location: Beecher's Hope rescue chain.
-- Prerequisites: continue epilogue combat chain.
-- Why now: direct setup for endgame pursuit missions.
-- Gold requirements: `docs/04-gold-medal-methodology.md#uncles-bad-day`.
-- Rewards/progress impact: leads into final pursuit missions.
-- Tips:
-  1. Fast routing is the key medal constraint.
+### Step E.11: The Tool Box
+- Location: Beecher's Hope supply route.
+- Prerequisites: Step E.10.
+- Gold: `docs/04-gold-medal-methodology.md#the-tool-box`.
+- Progress impact: epilogue progression.
 
-### Trying Again
-- Location: pre-final pursuit mission.
-- Prerequisites: after `Uncle's Bad Day`.
-- Why now: mandatory short transition to final hunt.
-- Gold requirements: `docs/04-gold-medal-methodology.md#trying-again`.
-- Rewards/progress impact: opens `A Really Big Bastard`.
-- Tips:
-  1. Keep straight-line movement for timer.
+### Step E.12: Home of the Gentry?
+- Location: Beecher's Hope.
+- Prerequisites: Step E.11.
+- Gold: `docs/04-gold-medal-methodology.md#home-of-the-gentry`.
+- Progress impact: epilogue progression.
 
-### A Really Big Bastard
+### Step E.13: A New Jerusalem
+- Location: Beecher's Hope build line.
+- Prerequisites: Step E.12.
+- Gold: `docs/04-gold-medal-methodology.md#a-new-jerusalem`.
+- Progress impact: epilogue progression.
+
+### Step E.14: A Quick Favor for an Old Friend
+- Location: Sadie chain.
+- Prerequisites: Step E.13.
+- Gold: `docs/04-gold-medal-methodology.md#a-quick-favor-for-an-old-friend`.
+- Progress impact: epilogue progression.
+
+### Step E.15: Uncle's Bad Day
+- Location: Beecher's Hope rescue line.
+- Prerequisites: Step E.14.
+- Gold: `docs/04-gold-medal-methodology.md#uncles-bad-day`.
+- Progress impact: epilogue progression.
+
+### Step E.16: Trying Again
+- Location: pre-final pursuit line.
+- Prerequisites: Step E.15.
+- Gold: `docs/04-gold-medal-methodology.md#trying-again`.
+- Progress impact: epilogue progression.
+
+### Step E.17: A Really Big Bastard
 - Location: final hunt setup.
-- Prerequisites: complete `Trying Again`.
-- Why now: required mission before final story conclusion.
-- Gold requirements: `docs/04-gold-medal-methodology.md#a-really-big-bastard`.
-- Rewards/progress impact: unlocks final mission.
-- Tips:
-  1. Maintain chase pressure; avoid route mistakes.
+- Prerequisites: Step E.16.
+- Gold: `docs/04-gold-medal-methodology.md#a-really-big-bastard`.
+- Progress impact: epilogue progression.
 
-### American Venom
+### Step E.18: American Venom
 - Location: story finale.
-- Prerequisites: complete all prior epilogue missions.
-- Why now: final required story mission.
-- Gold requirements: `docs/04-gold-medal-methodology.md#american-venom`.
-- Rewards/progress impact: full story completion requirement done.
-- Tips:
-  1. Keep mission objective focus over prolonged unnecessary firefights.
+- Prerequisites: Step E.17.
+- Gold: `docs/04-gold-medal-methodology.md#american-venom`.
+- Progress impact: full story completion line complete.
 
-### Epilogue cleanup block A: New Austin gated requirements
-- Location: New Austin and southern west map.
-- Prerequisites: Epilogue map access.
-- Why now: These cannot be cleanly completed earlier.
-- Do now:
-  1. Remaining dinosaur bones.
-  2. Remaining legendary fish.
-  3. New Austin herbs for Herbalist 9.
-  4. Any New Austin horse breeds for Horseman 10.
-- Rewards/progress impact: closes most remaining hard gates.
-- Tips:
-  1. Use one full New Austin loop with checklist discipline.
+### Step E.19: New Austin Cleanup Loop (Mandatory)
+- Location: New Austin full loop.
+- Prerequisites: Step E.18.
+- Progress impact: closes hard-gated completion tasks.
+- Must complete now:
+  1. Remaining New Austin dinosaur bones.
+  2. Remaining New Austin fish and fish-type gaps.
+  3. New Austin herbs for Herbalist requirements.
+  4. Any missing New Austin horse breeds.
 
-### Epilogue cleanup block B: Gang hideouts and combat leftovers
-- Location: Includes Thieves' Landing and Fort Mercer if pending.
-- Prerequisites: Epilogue free roam.
-- Why now: Final hideout checks are easiest in dedicated sweeps.
-- Rewards/progress impact: completes gang hideout requirement line.
-- Tips:
-  1. Confirm each hideout increments tracker before leaving region.
+### Step E.20: Final World Cleanup Loop (Mandatory)
+- Location: map-wide.
+- Prerequisites: Step E.19.
+- Progress impact: closes remaining world requirements.
+- Must complete now:
+  1. Remaining gang hideouts (including New Austin pair if still open).
+  2. Grave visits route.
+  3. Any unfinished stranger strands.
+  4. Remaining chance encounters/ambush counters if still short.
 
-### Epilogue cleanup block C: Graves and final strand mop-up
-- Location: map-wide grave route and any remaining stranger chains.
-- Prerequisites: Main story complete.
-- Why now: Grave visits are end-state cleanup by design.
-- Rewards/progress impact: clears final collectible/event lines.
-- Tips:
-  1. Run a single clockwise or counterclockwise grave route.
+### Step E.21: Challenges Closure (90/90)
+- Location: challenge-dependent routes.
+- Prerequisites: Step E.20.
+- Progress impact: completes major 100% requirement line.
+- Must complete now:
+  1. Finish all remaining high-friction ranks.
+  2. Confirm 90/90 in challenge tracker.
 
-### Epilogue cleanup block D: Final challenge closure (90/90)
-- Location: challenge-dependent.
-- Prerequisites: prior rank progression.
-- Why now: Last pass to eliminate any missed rank conditions.
-- Rewards/progress impact: required player-category completion.
-- Tips:
-  1. Use `docs/07-challenges-roadmap.md` for final rank-specific routing.
-
----
-
-## Final Verification Procedure (Do Not Skip)
-
-### Verify every total completion line in-game
+### Step E.22: Final In-Game Verification
 - Location: `Progress > Total Completion`.
-- Prerequisites: all route items above complete.
-- Why now: This catches silent misses that notes/checklists can miss.
+- Prerequisites: Step E.21.
+- Progress impact: confirms true 100% completion.
 - Method:
-  1. Check each category one by one.
-  2. For any unchecked line, open `docs/03-requirements-index.md` and resolve only that requirement.
-  3. Recheck tracker immediately after each fix.
-- Rewards/progress impact: confirms true 100% completion.
+  1. Resolve every unchecked line one-by-one using `docs/03-requirements-index.md`.
+  2. Re-check tracker after each fix.
 
-### Optional post-100 pass: mission gold replay sprint
-- Location: Story mission replay menu.
-- Prerequisites: 100% complete (recommended), gold catalog ready.
-- Why now: Keeps gold chasing separate from 100% mandatory flow.
+### Step E.23: Optional Gold Cleanup Phase
+- Location: mission replay menu.
+- Prerequisites: Step E.22.
+- Progress impact: gold medals and Gold Rush progress only.
 - Method:
-  1. Start with high-failure timed missions.
-  2. Use `docs/04-gold-medal-methodology.md` for objective-level planning.
-- Rewards/progress impact: supports Gold Rush progress without blocking 100% route.
+  1. Use `docs/04-gold-medal-methodology.md` and clear replay medals in chapter order.
 
 ## Sources
-1. GTAForums strategy-order reference thread: https://gtaforums.com/topic/922595-rdr2-100-completion-strategy-guide/
+1. GTAForums strategy-order reference: https://gtaforums.com/topic/922595-rdr2-100-completion-strategy-guide/
 2. GTABase 100% requirement checklist: https://www.gtabase.com/red-dead-redemption-2/guides/red-dead-redemption-2-100-completion-guide-checklist
-3. PowerPyx 100% guide/checklist: https://www.powerpyx.com/red-dead-redemption-2-100-guide-checklist/
+3. PowerPyx 100% guide: https://www.powerpyx.com/red-dead-redemption-2-100-guide-checklist/
 4. Mission gold objective reference: https://holdtoreset.com/rdr2-gold-medals-guide/
