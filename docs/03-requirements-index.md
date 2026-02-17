@@ -1,510 +1,976 @@
-# 100% Requirements Guide (Plain English)
+# 100% Requirements Encyclopedia (Detailed Walkthrough)
 
-This page explains every requirement that feeds Story Mode 100% completion.
+This page covers every requirement that contributes to Story Mode 100% completion.
 
-For each requirement, you get:
-1. What actually counts.
-2. The best time to do it.
-3. The efficient way to do it.
-4. Common mistakes that waste time.
+For each one, you will find:
+1. What the game actually counts.
+2. The best chapter timing.
+3. Prerequisites and unlocks.
+4. Exact way to complete it efficiently.
+5. Useful locations and route notes.
+6. Reward/benefit context.
+7. Common mistakes and how to recover.
 
 ## Missions and Events
 
-### Complete the main story
-What counts:
-- Finish the full story through `American Venom`.
+## Complete the Story
+### What counts
+You must complete the full story through the end of the epilogue (`American Venom`).
 
-Best time:
-- Naturally across your playthrough.
+### Best timing
+Naturally across the run. Do not rush only story and ignore side systems.
 
-Efficient method:
-1. Progress story normally while running side systems in parallel.
-2. Do not delay all side content until after epilogue.
+### Prerequisites
+None.
 
-Common mistakes:
-- Treating post-story as the start of 100% instead of the cleanup phase.
+### Efficient method
+1. Progress story steadily.
+2. Keep side-content lanes active in Chapters 2-6.
+3. Enter epilogue with most non-gated side requirements already underway.
 
-### Complete 10 Stranger mission strands
-What counts:
-- Ten full stranger strands, not ten first missions.
+### Locations
+Story-wide.
 
-Best time:
-- Start in Chapter 2; keep progress going through Chapter 6.
+### Reward/benefit
+1. Opens all map access and final cleanup opportunities.
+2. Unlocks epilogue-only requirement completions.
 
-Efficient method:
-1. Prioritize strands that overlap required collectibles:
-   - `A Test of Faith` (bones)
-   - `A Fisher of Fish` (legendary fish)
-   - `Geology for Beginners` (rock carvings)
-   - `Smoking and Other Hobbies` (cards)
-   - `A Better World, A New Friend` (hunting requests)
-   - `Duchesses and Other Animals` (exotics, Chapter 4+)
-2. Fill remaining slots with nearby low-friction strands.
+### Gold overlap
+No gold medals required for Story 100.
 
-Common mistakes:
-- Starting many strands but finishing few.
+### Common mistakes
+1. Treating epilogue as the starting point for all side content.
 
-### Complete 5 bounty missions
-What counts:
-- Five sheriff bounty posters completed.
+### Recovery
+If side progress is behind, return to chapter-aware route and start long-tail tasks before epilogue finale when possible.
 
-Best time:
-- Chapters 2-4 while you are already moving between towns.
+## Complete 10 Stranger Mission Strands
+### What counts
+Ten complete stranger strands (full chains), not ten first meetings.
 
-Efficient method:
-1. Hit sheriff boards in your route towns instead of doing dedicated long detours.
-2. Rotate towns if a poster is temporarily unavailable.
+### Best timing
+Start Chapter 2. Continue through Chapter 6.
 
-Common mistakes:
-- Waiting in one town for one specific poster.
+### Prerequisites
+Some strands are chapter-gated.
 
-### Complete 25 chance encounters
-What counts:
-- Twenty-five random world encounters resolved.
+### Efficient method
+Use high-overlap strands first:
+1. `A Test of Faith` (Dinosaur Bones)
+2. `A Fisher of Fish` (Legendary Fish)
+3. `Geology for Beginners` (Rock Carvings)
+4. `Smoking and Other Hobbies` (Cards)
+5. `A Better World, A New Friend` (Hunting Requests)
+6. `Duchesses and Other Animals` (Exotics, Chapter 4+)
+7. `The Veteran`
+8. `Arcadia for Amateurs`
+9. `The Noblest of Men, and a Woman`
+10. One additional convenient city/local chain
 
-Best time:
-- Entire run (start in Chapter 2).
+Recommended additional strand pool when one of the above is blocked:
+1. `The Artist's Way`
+2. `He's British, Of Course`
+3. `The Veteran`
+4. `Arcadia for Amateurs`
 
-Efficient method:
+### Locations
+1. Valentine/Heartlands starts several early chains.
+2. Saint Denis opens heavy strand density in Chapter 4.
+
+### Reward/benefit
+Many required collectibles are completed inside these strands.
+
+### Gold overlap
+None required.
+
+### Common mistakes
+1. Starting many strands and finishing few.
+2. Ignoring delayed follow-up mission spawns.
+
+### Recovery
+1. Reopen journal and finish active chains one at a time.
+2. Sleep 24-48 hours between stalled mission parts.
+
+## Complete 5 Bounties
+### What counts
+Any five completed sheriff bounty missions.
+
+### Best timing
+Chapters 2-4 while traveling town-to-town.
+
+### Prerequisites
+Bounty posters must be available at active sheriff offices.
+
+### Efficient method
+Use a rolling town loop:
+1. Valentine poster(s)
+2. Rhodes poster(s)
+3. Strawberry poster
+4. Saint Denis poster
+5. Use epilogue posters only if needed
+
+Reliable early-moderate targets:
+1. Benedict Allbright (Valentine)
+2. Ellie Anne Swan (Valentine)
+3. Mark Johnson (Rhodes)
+4. Joshua Brown (Strawberry)
+5. Lindsey Wofford (Saint Denis)
+
+### Locations
+Valentine, Rhodes, Strawberry, Saint Denis, later Blackwater/Tumbleweed.
+
+### Reward/benefit
+1. Money income.
+2. Combat and horse-control practice useful for challenge ranks.
+
+### Gold overlap
+No direct medal linkage.
+
+### Common mistakes
+1. Waiting for one specific poster to appear.
+
+### Recovery
+Move to next sheriff town and return later.
+
+## Complete 25 Chance Encounters
+### What counts
+Twenty-five random encounter events completed.
+
+### Best timing
+Whole run, beginning Chapter 2.
+
+### Prerequisites
+None.
+
+### Efficient method
 1. Ride roads naturally between objectives.
-2. Respond to white-dot random events as you pass them.
+2. Respond to white-dot events immediately.
+3. Avoid excessive fast travel until this counter is complete.
 
-Common mistakes:
-- Overusing fast travel and then grinding encounters at the end.
+### Locations
+High traffic roads around Valentine, Rhodes, Saint Denis outskirts, Roanoke roads.
 
-### Survive one gang ambush
-What counts:
-- One valid ambush event survived.
+### Reward/benefit
+Passive requirement that becomes painful only if delayed.
 
-Best time:
-- Usually completes naturally while doing chance encounters.
+### Gold overlap
+None.
 
-Efficient method:
-1. Travel roads in known ambush regions while doing other tasks.
-2. Keep combat-ready loadout when riding.
+### Common mistakes
+1. Postponing this to post-story.
 
-Common mistakes:
-- Assuming any random fight counts as an ambush.
+### Recovery
+Run dedicated road circuits at day/night transitions and sleep-reset if dry.
 
-### Clear 6 gang hideouts
-What counts:
-- All six required hideouts in total-completion tracking.
+## Survive One Gang Ambush
+### What counts
+One valid ambush survived and registered.
 
-Best time:
-- Four through story progression; final New Austin clears in epilogue.
+### Best timing
+Usually completes while doing chance encounters.
 
-Efficient method:
-1. Let story clear the mandatory early hideouts.
-2. Sweep New Austin hideouts during epilogue cleanup block.
+### Prerequisites
+None.
 
-Common mistakes:
-- Leaving before a hideout is fully cleared.
+### Efficient method
+1. Ride ambush-prone routes while doing other tasks.
+2. Keep mid-range weapon ready when traveling.
+
+### Locations
+Lemoyne roads, Roanoke Ridge routes, Tall Trees area.
+
+### Reward/benefit
+Removes a commonly forgotten small requirement.
+
+### Gold overlap
+None.
+
+### Common mistakes
+Confusing generic gunfights with true ambush events.
+
+### Recovery
+Keep rotating regions and road times until tracker ticks.
+
+## Clear 6 Gang Hideouts
+### What counts
+All six required hideouts complete.
+
+### Best timing
+Story clears several automatically; finish New Austin pair in epilogue.
+
+### Prerequisites
+Story progression and epilogue access.
+
+### Efficient method
+1. Confirm story-cleared hideouts counted.
+2. Sweep New Austin hideouts in one dedicated epilogue loop.
+
+### Locations
+Required hideouts to track:
+1. Six Point Cabin
+2. Shady Belle
+3. Beaver Hollow
+4. Hanging Dog Ranch
+5. Thieves' Landing
+6. Fort Mercer
+
+### Reward/benefit
+Strong combat loot and requirement clearance.
+
+### Gold overlap
+None.
+
+### Common mistakes
+Leaving before full clear confirmation.
+
+### Recovery
+Leave, reset, and clear again if count did not increase.
 
 ## Collectibles
 
-### Discover one Point of Interest
-What counts:
-- One valid POI entry registered.
+## Discover One Point of Interest
+### What counts
+One valid POI inspected and recorded.
 
-Best time:
-- Early (Chapter 2/3) when passing any known POI.
+### Best timing
+Chapter 2-3 early travel.
 
-Efficient method:
-1. Hit a simple POI near route flow.
-2. Ensure inspect/journal trigger appears.
+### Efficient method
+Hit an easy POI on your route and force inspect interaction.
 
-Common mistakes:
-- Visiting without triggering interaction.
+### Good locations
+Tiny Church, Face in Cliff, Strange Statues area.
 
-### Visit all 9 graves
-What counts:
-- All nine required graves interacted with.
+### Reward/benefit
+Quick requirement cleared early.
 
-Best time:
-- Epilogue cleanup.
+### Common mistakes
+Walking past POI without inspect trigger.
 
-Efficient method:
-1. Run a dedicated grave sweep route.
-2. Confirm counter increments each stop.
+### Recovery
+Revisit and interact until journal entry appears.
 
-Common mistakes:
-- Doing a full sweep and only then checking tracker.
+## Visit 9 Graves
+### What counts
+All nine graves paid respects to.
 
-### Complete one cigarette card set
-What counts:
-- One full set turned in.
+### Best timing
+Epilogue cleanup.
 
-Best time:
-- Early-mid game once cash flow is healthy.
+### Prerequisites
+Story completion.
 
-Efficient method:
-1. Start `Smoking and Other Hobbies`.
-2. Use bulk premium cigarette buying to complete one set quickly.
-3. Mail set immediately.
+### Efficient method
+1. Run one dedicated grave circuit.
+2. Check counter every 2-3 graves.
 
-Common mistakes:
-- Collecting many cards and mailing none.
+### Locations
+Map-wide, including northern and eastern mountain regions.
 
-### Find all 30 dinosaur bones
-What counts:
-- All bones found and chain completed.
+### Reward/benefit
+Large collectible block resolved in one route.
 
-Best time:
-- Start early; finish New Austin pieces in epilogue.
+### Gold overlap
+None.
 
-Efficient method:
-1. Clear all non-New-Austin bones during story chapters.
-2. Finish remaining in epilogue.
+### Common mistakes
+Doing all nine without verifying count as you go.
 
-Common mistakes:
-- Saving the entire chain for the end.
+### Recovery
+Revisit missing grave locations in smaller verified batches.
 
-### Catch all 13 legendary fish
-What counts:
-- Catch and submit all fish in the quest chain.
+## Complete One Cigarette Card Set
+### What counts
+One full set mailed via the related stranger quest.
 
-Best time:
-- Start when unlocked; finish New Austin fish in epilogue.
+### Best timing
+Early-mid game once cash is comfortable.
 
-Efficient method:
-1. Buy all special lures.
-2. Group catches by geography.
-3. Mail submissions in batches.
+### Prerequisites
+Start `Smoking and Other Hobbies`.
 
-Common mistakes:
-- Using wrong lure type and assuming spawn is broken.
+### Efficient method
+1. Buy premium cigarettes in bulk at general stores.
+2. Discard duplicates and keep opening packs.
+3. Mail one completed set immediately.
 
-### Complete all Exotics requests
-What counts:
-- All Algernon request rounds completed.
+### Locations
+Any general store + nearest post office.
 
-Best time:
-- Start in Chapter 4 as soon as unlocked.
+### Reward/benefit
+Fast requirement with controllable speed.
 
-Efficient method:
-1. Begin as soon as Saint Denis chapter flow opens it.
-2. Collect plumes and orchids continuously while in Lemoyne/surrounding routes.
+### Gold overlap
+None.
 
-Common mistakes:
-- Starting exotics only during final cleanup.
+### Common mistakes
+Collecting cards but never mailing a complete set.
 
-### Find all 10 rock carvings
-What counts:
-- All carvings discovered and chain resolved.
+### Recovery
+Target one set and farm until complete.
 
-Best time:
-- Chapters 2-4 travel phase.
+## Find All 30 Dinosaur Bones
+### What counts
+All 30 bones found and chain resolved.
 
-Efficient method:
-1. Run a dedicated geographic loop.
-2. Mark each carving only after interaction confirmation.
+### Best timing
+Start in Chapter 2, finish in epilogue.
 
-Common mistakes:
-- Assuming proximity equals discovery.
+### Prerequisites
+Start `A Test of Faith`; epilogue for New Austin pieces.
 
-### Complete all Hunting Requests
-What counts:
-- Complete all request posters in the chain.
+### Efficient method
+1. Clear all eastern/northern bones during story chapters.
+2. Save New Austin bones for epilogue block.
+3. Keep strict checklist per region.
 
-Best time:
-- Start early; final request stage finishes in epilogue.
+### Locations
+New Hanover, Ambarino, West Elizabeth, Lemoyne, New Austin.
 
-Efficient method:
-1. Take poster.
-2. Collect exact perfect carcasses (do not skin when whole carcass required).
-3. Mail full set.
+### Reward/benefit
+Major collectible requirement and stranger progression.
 
-Common mistakes:
-- Mailing partial sets or spoiling carcass flow.
+### Gold overlap
+None.
 
-### Complete one treasure hunt chain
-What counts:
-- One full chain solved.
+### Common mistakes
+Not tracking which bones were confirmed.
 
-Best time:
-- Early-mid game for cash and challenge overlap.
+### Recovery
+Use region-by-region re-sweep with immediate confirmation notes.
 
-Efficient method:
-1. Pick one chain and finish it completely.
-2. Use the reward cash to fund other completion systems.
+## Catch All 13 Legendary Fish
+### What counts
+All required fish caught and submitted in quest chain.
 
-Common mistakes:
-- Starting many treasure chains and finishing none.
+### Best timing
+Start when fishing chain opens; finish epilogue-only zones later.
 
-### Find all 20 dreamcatchers
-What counts:
-- All dreamcatchers discovered and final clue resolved.
+### Prerequisites
+`A Fisher of Fish` started, special lures purchased.
 
-Best time:
-- During New Hanover/West Elizabeth sweeps.
+### Efficient method
+1. Buy all special lures first.
+2. Run catches by geography.
+3. Mail catches in efficient batches.
 
-Efficient method:
-1. Follow cluster route with strict checklist.
-2. Confirm each interaction.
+Legendary fish list for manual tracking:
+1. Bluegill
+2. Bullhead Catfish
+3. Chain Pickerel
+4. Lake Sturgeon
+5. Largemouth Bass
+6. Longnose Gar
+7. Muskie
+8. Perch
+9. Redfin Pickerel
+10. Rock Bass
+11. Smallmouth Bass
+12. Sockeye Salmon
+13. Steelhead Trout
 
-Common mistakes:
-- Missing one and not knowing which region it was in.
+### Locations
+Map-wide lakes/rivers including New Austin waters.
+
+### Reward/benefit
+Major collectible requirement and strong fishing overlap for Survivalist.
+
+### Gold overlap
+None.
+
+### Common mistakes
+Using wrong lure type and wasting time.
+
+### Recovery
+Switch lure by water type and retry at different times.
+
+## Complete Exotics (All Requests)
+### What counts
+All Algernon request rounds completed.
+
+### Best timing
+Begin immediately in Chapter 4 after unlock.
+
+### Prerequisites
+Chapter 4 unlock for `Duchesses and Other Animals`.
+
+### Efficient method
+1. Start quest as soon as available.
+2. Gather plumes continuously when in Bayou/Saint Denis region.
+3. Collect orchid routes in planned loops.
+4. Turn in full request sets only.
+
+Request checklist (use this to avoid missing one item late):
+1. Request 1: 5 Snowy Egret Plumes, 5 Little Egret Plumes, 5 Reddish Egret Plumes, 15 Lady of the Night Orchids.
+2. Request 2: 20 Heron Plumes, 7 Lady Slipper Orchids, 10 Moccasin Flower Orchids.
+3. Request 3: 25 Gator Eggs, 3 Acuna's Star Orchids, 7 Cigar Orchids, 5 Ghost Orchids.
+4. Request 4: 30 Spoonbill Plumes, 5 Night Scented Orchids, 10 Rat Tail Orchids, 5 Spider Orchids.
+5. Request 5: 5 Clamshell Orchids, 5 Dragon's Mouth Orchids, 5 Queen's Orchids, 10 Sparrow's Egg Orchids.
+
+### Locations
+Saint Denis/Bayou Nwa + orchid routes across multiple regions.
+
+### Reward/benefit
+Completes one of the highest-friction collectible chains before endgame crunch.
+
+### Gold overlap
+None.
+
+### Common mistakes
+Starting exotics only in epilogue.
+
+### Recovery
+Run dedicated exotics sessions with sleep-reset rotation when spawn flow stalls.
+
+## Find 10 Rock Carvings
+### What counts
+All carvings found and chain advanced to completion.
+
+### Best timing
+Chapters 2-4 while doing mountain travel.
+
+### Prerequisites
+Start `Geology for Beginners`.
+
+### Efficient method
+1. Run one complete carving loop.
+2. Confirm every interaction.
+3. Finish mail/quest follow-up.
+
+### Locations
+Mostly elevated zones in New Hanover/West Elizabeth/Ambarino.
+
+### Reward/benefit
+Efficient overlap with bones/dreamcatcher routes.
+
+### Gold overlap
+None.
+
+### Common mistakes
+Marking site visited without interaction completion.
+
+### Recovery
+Revisit every suspected miss and force inspect.
+
+## Complete Hunting Requests
+### What counts
+All hunting request posters completed.
+
+### Best timing
+Start early; finish final stage in epilogue.
+
+### Prerequisites
+Poster pickup at post offices.
+
+### Efficient method
+1. Take one poster at a time.
+2. Collect exact perfect carcasses required.
+3. Do not skin when whole carcass is required.
+4. Mail full set.
+
+Hunting request checklist:
+1. Request 1: perfect rabbit carcass, perfect squirrel carcass.
+2. Request 2: perfect cardinal carcass, perfect woodpecker carcass, perfect rat carcass.
+3. Request 3: perfect chipmunk carcass, perfect oriole carcass, perfect robin carcass, perfect opossum carcass.
+4. Request 4: perfect songbird carcass, perfect sparrow carcass, perfect toad carcass, perfect bullfrog carcass, perfect skunk carcass.
+5. Request 5 (epilogue): perfect cedar waxwing carcass, perfect blue jay carcass, perfect crow carcass, perfect bat carcass, perfect beaver carcass.
+
+### Locations
+Post offices + species-specific hunt zones.
+
+### Reward/benefit
+Major collectible requirement with strong hunting skill overlap.
+
+### Gold overlap
+None.
+
+### Common mistakes
+Carcass quality errors and partial mailing.
+
+### Recovery
+Re-hunt only missing species and submit complete set.
+
+## Complete One Treasure Hunt Chain
+### What counts
+Any one full treasure chain completed.
+
+### Best timing
+Early-mid game.
+
+### Prerequisites
+Acquire a starter treasure map.
+
+### Efficient method
+1. Pick one chain and finish it fully before starting another.
+2. Use payout to fund card/exotics/challenge logistics.
+
+### Locations
+Chain-dependent map clues.
+
+### Reward/benefit
+Large cash boost and Explorer challenge synergy.
+
+### Gold overlap
+None.
+
+### Common mistakes
+Fragmenting across multiple unfinished treasure lines.
+
+### Recovery
+Return to one chain and close it fully.
+
+## Find 20 Dreamcatchers
+### What counts
+All dreamcatchers found and final clue completed.
+
+### Best timing
+Chapters 2-4 while traversing New Hanover and nearby regions.
+
+### Efficient method
+1. Use strict 20-item checklist.
+2. Sweep by region, not random wandering.
+
+### Locations
+Mostly forested routes in New Hanover and West Elizabeth.
+
+### Reward/benefit
+Large collectible progress chunk.
+
+### Gold overlap
+None.
+
+### Common mistakes
+Forgetting one late dreamcatcher with no note.
+
+### Recovery
+Re-sweep by region with fresh checklist.
 
 ## Compendium
 
-### Discover 50 animals
-What counts:
-- Fifty distinct species discovered/studied as required by tracker.
+## Discover 50 Animals
+### What counts
+50 distinct animal species recorded.
 
-Best time:
-- Entire run.
+### Best timing
+Whole run.
 
-Efficient method:
-1. Study aggressively during normal travel.
-2. Use biome variety instead of farming one zone.
+### Efficient method
+1. Study first, then kill/skin if needed.
+2. Move across multiple biomes to avoid duplicates.
 
-Common mistakes:
-- Studying duplicates while missing whole biomes.
+Fast 50-species starter mix (example checklist):
+1. Deer, pronghorn, elk, bison.
+2. Wolf, coyote, fox, black bear, grizzly.
+3. Rabbit, squirrel, chipmunk, raccoon, skunk, badger, opossum, beaver.
+4. Alligator, turtle, snake, frog/toad.
+5. Eagle, hawk, raven, crow, heron, egret, duck, goose, turkey.
+6. Plus regional fillers from Bayou/Ambarino/Roanoke.
 
-### Discover 10 fish
-What counts:
-- Ten fish species in compendium requirement.
+### Best areas
+Heartlands, Bayou, Big Valley, Roanoke.
 
-Best time:
-- While doing legendary fish and survivalist progress.
+### Reward/benefit
+Compendium progress builds naturally and reduces late grind.
 
-Efficient method:
-1. Rotate river/lake/swamp zones with proper lures.
-2. Confirm entries as you go.
+### Gold overlap
+Helps mission combat/hunting consistency indirectly.
 
-Common mistakes:
-- Catching fish without completing required compendium action.
+### Common mistakes
+Spending too long in one biome.
 
-### Obtain 10 equipment pieces
-What counts:
-- Ten valid equipment entries tracked in compendium.
+### Recovery
+Target missing biome-specific species.
 
-Best time:
-- Mid-late game while challenge progression is active.
+## Discover 10 Fish
+### What counts
+10 fish species registered.
 
-Efficient method:
-1. Unlock challenge gear.
-2. Buy/claim pieces from trapper/gunsmith systems.
+### Best timing
+During fishing and Survivalist progression.
 
-Common mistakes:
-- Unlocking but not actually obtaining items.
+### Efficient method
+Use varied water types and confirm compendium updates frequently.
 
-### Discover all required gangs
-What counts:
-- Required enemy gang entries completed in compendium requirement.
+Easy 10-species set:
+1. Bluegill
+2. Chain Pickerel
+3. Redfin Pickerel
+4. Rock Bass
+5. Perch
+6. Bullhead Catfish
+7. Largemouth Bass
+8. Smallmouth Bass
+9. Longnose Gar
+10. Steelhead Trout
 
-Best time:
-- Mostly natural via story + hideout clears.
+### Common mistakes
+Catching fish without checking registration.
 
-Efficient method:
-1. Confirm gang entries while doing hideouts and regional combat.
+### Recovery
+Repeat catches for missing species and verify immediately.
 
-Common mistakes:
-- Assuming story progression auto-counted every gang entry.
+## Obtain 10 Equipment Pieces
+### What counts
+10 qualifying equipment entries obtained.
 
-### Discover 10 horse breeds
-What counts:
-- Ten breeds discovered/studied.
+### Best timing
+Mid-late game while challenge unlocks are flowing.
 
-Best time:
-- Chapters 2-6 while traveling across regions.
+### Efficient method
+1. Progress challenge categories.
+2. Buy unlocked reinforced equipment from trapper.
 
-Efficient method:
-1. Study stable horses and wild breeds as encountered.
-2. Keep checklist to avoid duplicates.
+Fast path:
+1. Rank 1 in all nine challenge trees gives broad equipment unlocks quickly.
+2. Buy reinforced holster, off-hand holster, gun belt, and bandolier pieces as they unlock.
 
-Common mistakes:
-- Riding/mounting without proper study action.
+### Common mistakes
+Unlocking equipment but never purchasing/claiming it.
 
-### Collect 20 plant species
-What counts:
-- Twenty distinct herbs/plants for compendium requirement.
+### Recovery
+Review trapper unlock list and buy missing pieces.
 
-Best time:
-- Entire run, especially while doing Herbalist challenges.
+## Discover Required Gang Entries
+### What counts
+All required gang entries in compendium objective.
 
-Efficient method:
-1. Gather from multiple biomes.
-2. Track species names, not total pick count.
+### Best timing
+Mostly natural through story and hideout clears.
 
-Common mistakes:
-- Re-picking the same common herbs.
+### Efficient method
+If one is missing, engage that gang in its territory and re-check compendium.
 
-### Use 48 weapon types
-What counts:
-- Forty-eight weapon types recorded as used.
+### Common mistakes
+Assuming story alone guaranteed full gang registration.
 
-Best time:
-- Mid-late game with broad weapon access.
+### Recovery
+Target missing gang region and force encounter.
 
-Efficient method:
-1. Maintain weapon-class checklist.
-2. Register usage with each type while doing combat challenges.
+## Discover 10 Horse Breeds
+### What counts
+10 breeds discovered.
 
-Common mistakes:
-- Owning weapon types without registering usage.
+### Best timing
+Across Chapters 2-6.
+
+### Efficient method
+1. Study stable horses whenever in town.
+2. Study wild herds during travel.
+
+Easy 10-breed target list:
+1. Tennessee Walker
+2. Morgan
+3. Kentucky Saddler
+4. American Standardbred
+5. Appaloosa
+6. American Paint
+7. Hungarian Halfbred
+8. Nokota
+9. Mustang
+10. Thoroughbred
+
+### Common mistakes
+Mounting without study.
+
+### Recovery
+Revisit breeds and use explicit study interaction.
+
+## Collect 20 Plant Species
+### What counts
+20 distinct plant species.
+
+### Best timing
+Whole run, especially while doing Herbalist challenges.
+
+### Efficient method
+1. Track names, not quantity.
+2. Rotate biomes for unique herb pools.
+
+Easy 20-plant start set:
+1. Yarrow
+2. Burdock Root
+3. Oregano
+4. Creeping Thyme
+5. Wild Mint
+6. Sage
+7. Hummingbird Sage
+8. Prairie Poppy
+9. English Mace
+10. Golden Currant
+11. Red Sage
+12. Desert Sage
+13. Violet Snowdrop
+14. Wintergreen Berry
+15. Evergreen Huckleberry
+16. Blackberry
+17. Raspberry
+18. Oleander Sage
+19. Indian Tobacco
+20. Milkweed
+
+### Common mistakes
+Farming common herbs repeatedly.
+
+### Recovery
+Use missing-species list and route targeted zones.
+
+## Use 48 Weapon Types
+### What counts
+48 weapon types registered as used.
+
+### Best timing
+Mid-late game when inventory variety is broad.
+
+### Efficient method
+1. Keep class checklist (sidearms, repeaters, rifles, shotguns, bows, throwables, melee).
+2. Register usage intentionally while doing combat tasks/challenges.
+
+Coverage checklist by class:
+1. Sidearms: revolvers + pistols.
+2. Long guns: repeaters + rifles + sniper rifles.
+3. Shotguns: double-barreled/pump/semi/repeating variants.
+4. Archery/throwables: bow variants, knives, tomahawks, dynamite/fire bottles.
+5. Melee: knife/hatchet/machete family.
+
+### Common mistakes
+Owning weapons without registered usage.
+
+### Recovery
+Equip and use missing types one by one with verification checks.
 
 ## Player
 
-### Max Health, Stamina, and Dead Eye
-What counts:
-- All three player attributes at required max state.
+## Reach Maximum Health, Stamina, and Dead Eye
+### What counts
+All three attributes at required completion state.
 
-Best time:
-- Progresses across whole run; usually finalizes after broad challenge completion.
+### Best timing
+Naturally across run, usually completed after substantial challenge progress.
 
-Efficient method:
-1. Keep challenge progression active.
-2. Buy/claim attribute-supporting reinforced gear as unlocked.
+### Efficient method
+1. Keep challenge completion moving.
+2. Buy/claim reinforced challenge gear that supports attribute maxing.
 
-Common mistakes:
-- Ignoring trapper equipment dependencies.
+### Common mistakes
+Ignoring the gear side of attribute progression.
 
-### Reach horse bonding level 4
-What counts:
-- One horse at bonding level 4.
+### Recovery
+Finish missing challenge categories and purchase remaining reinforced gear.
 
-Best time:
-- Start immediately with your main horse.
+## Reach Horse Bonding Level 4
+### What counts
+One horse at bond level 4.
 
-Efficient method:
-1. Use one horse consistently.
-2. Feed, brush, calm, and keep it alive.
+### Best timing
+Start Chapter 2 and maintain continuously.
 
-Common mistakes:
-- Frequent horse swaps that reset practical bond momentum.
+### Efficient method
+Use one primary horse consistently and maintain it actively.
 
-### Complete all 90 challenges
-What counts:
-- 10 ranks in each of the 9 challenge categories.
+### Common mistakes
+Frequent horse changes and accidental horse death loops.
 
-Best time:
-- Entire run from Chapter 2 onward.
+### Recovery
+Commit to one horse until bond level 4 is locked.
 
-Efficient method:
-1. Rotate categories continuously.
-2. Push high-friction ranks during dedicated sessions.
-3. Leave true New Austin-gated ranks for epilogue.
+## Complete All 90 Challenges
+### What counts
+All ranks in all 9 challenge categories.
 
-Common mistakes:
-- Grinding one category to exhaustion and stalling overall progress.
+### Best timing
+Start in Chapter 2. Progress continuously.
+
+### Efficient method
+1. Unlock all 9 categories early.
+2. Run challenge rotation every session.
+3. Tackle high-friction ranks in dedicated focus blocks.
+4. Save New Austin-gated ranks for epilogue cleanup.
+
+### Detailed challenge roadmap
+See `docs/07-challenges-roadmap.md` for chapter timing, high-risk ranks, and concrete execution notes per category.
+
+### Common mistakes
+1. Grinding one category to rank 10 before touching others.
+2. Ignoring early easy ranks until late game.
+
+### Recovery
+Rebuild momentum with one easy rank in each stalled category, then rotate.
 
 ## Miscellaneous
 
-### Discover 5 shacks
-What counts:
-- Five required shack discoveries.
+## Discover 5 Shacks
+### What counts
+Five valid shack discoveries.
 
-Best time:
-- During normal regional sweeps.
+### Best timing
+During regional sweeps.
 
-Efficient method:
-1. Pick five along your existing travel lines.
-2. Ensure each one registers discovery.
+### Efficient method
+Choose five route-adjacent shacks and verify each as discovered.
 
-Common mistakes:
-- Riding past instead of entering/discovering properly.
+Five easy options:
+1. Fairvale Shanty
+2. The Loft
+3. Mysterious Hill Home
+4. Bayall Edge
+5. Crawdad Willies
 
-### Kill 5 legendary animals
-What counts:
-- Five legendary kills.
+### Common mistakes
+Passing by without discovery trigger.
 
-Best time:
-- Mid-late game during hunting loops.
+### Recovery
+Re-enter and verify count increment.
 
-Efficient method:
-1. Take easy/nearby legendaries first.
-2. Combine with hunting/challenge routes.
+## Kill 5 Legendary Animals
+### What counts
+Five legendary kills.
 
-Common mistakes:
-- Leaving all legendary hunts to one late grind block.
+### Best timing
+Mid-late game while hunting loops are active.
 
-### Play all 4 table games
-What counts:
-- Play blackjack, dominoes, poker, and five finger fillet.
+### Efficient method
+Pick easy/central targets first and pair with nearby objectives.
 
-Best time:
-- Early town loops (Chapters 2-4).
+Recommended first five legendary animals:
+1. Legendary Buck
+2. Legendary Beaver
+3. Legendary Ram
+4. Legendary Boar
+5. Legendary Coyote
 
-Efficient method:
-1. Hit each game once during city/town passes.
+### Common mistakes
+Saving all five for one late grind session.
 
-Common mistakes:
-- Exiting before game state registers.
+### Recovery
+Do 1-2 legendary hunts per major chapter block instead.
 
-### Interact with 5 ranters/ravers/campaigners
-What counts:
-- Five valid public-speaker interactions.
+## Play All 4 Table Games
+### What counts
+Play poker, blackjack, dominoes, and five finger fillet.
 
-Best time:
-- Saint Denis phases are easiest.
+### Best timing
+Early town loops.
 
-Efficient method:
-1. Do this while handling Saint Denis misc objectives.
+### Efficient method
+Batch in one or two town sessions.
 
-Common mistakes:
-- Listening passively without triggering interaction completion.
+Quick location map:
+1. Poker: Valentine or Saint Denis.
+2. Blackjack: Rhodes or Van Horn.
+3. Dominoes: Emerald Ranch or Saint Denis.
+4. Five Finger Fillet: Strawberry, Valentine, or Van Horn.
 
-### Take one bath
-What counts:
-- One completed bath service.
+### Common mistakes
+Leaving before a round counts.
 
-Best time:
-- First convenient hotel stop.
+### Recovery
+Replay each missing game type once.
 
-Efficient method:
-1. Buy and complete once, confirm tracker.
+## Interact with 5 Ranters/Ravers/Campaigners
+### What counts
+Five qualifying interactions.
 
-### Watch one show
-What counts:
-- Attend one valid show performance.
+### Best timing
+Saint Denis heavy chapter sections.
 
-Best time:
-- Early city/town entertainment pass.
+### Efficient method
+Do city walk loops and interact fully with public speakers.
 
-Efficient method:
-1. Buy ticket and stay through register point.
+### Common mistakes
+Listening without interaction completion.
 
-### Visit one theater
-What counts:
-- Attend a theater performance.
+### Recovery
+Repeat in Saint Denis until counter ticks.
 
-Best time:
-- During Saint Denis misc sweep.
+## Take 1 Bath
+### What counts
+One complete bath service.
 
-Efficient method:
-1. Buy ticket and complete attendance.
+### Best timing
+First practical hotel stop.
 
-### Craft all required recipe types
-What counts:
-- Craft each required category (food/tonic/ammo/etc.) for the completion objective.
+### Efficient method
+Do it early and remove it from mental load.
 
-Best time:
-- Mid-game once ingredients and pamphlets are flowing.
+### Common mistakes
+Exiting interaction too quickly.
 
-Efficient method:
-1. Craft intentionally by category, not randomly.
-2. Check the tracker after each category completion.
+### Recovery
+Buy and complete bath again.
 
-Common mistakes:
-- Crafting many items in one category and missing another category entirely.
+## Watch 1 Show
+### What counts
+Attend one valid show.
 
-### Complete all required robbery types
-What counts:
-- Complete all required robbery categories for tracker objective.
+### Best timing
+Early-mid game town entertainment pass.
 
-Best time:
-- Mid-late game while Bandit progress is active.
+### Efficient method
+Ticket + full attendance until counted.
 
-Efficient method:
-1. Do one clean completion for each required robbery type.
-2. Verify each type count in progress tracker.
+### Common mistakes
+Leaving early.
 
-Common mistakes:
-- Repeating one robbery type and wondering why objective is still incomplete.
+### Recovery
+Re-attend and confirm tracker.
 
-## Final 100% Check Procedure
-When everything looks done:
-1. Open `Progress > Total Completion`.
-2. Confirm every category objective is checked.
-3. If anything is missing, go directly to that section in this guide and run the recovery advice from the troubleshooting page.
+## Visit 1 Theater
+### What counts
+Attend theater performance.
+
+### Best timing
+Saint Denis chapter loops.
+
+### Efficient method
+Combine with ranters/city tasks.
+
+### Common mistakes
+Not checking completion tracker after show.
+
+### Recovery
+Re-attend once and verify.
+
+## Craft Required Recipe Types
+### What counts
+Craft each required recipe category for completion objective.
+
+### Best timing
+Mid-game when ingredients and pamphlets are available.
+
+### Efficient method
+Craft by category deliberately instead of random crafting.
+
+### Common mistakes
+Crafting many items in one category while missing others.
+
+### Recovery
+Open objective, identify missing categories, craft exactly those.
+
+## Complete Required Robbery Types
+### What counts
+Complete all required robbery categories (coach, home, shop, train).
+
+### Best timing
+Mid-late game, overlaps Bandit progress.
+
+### Efficient method
+Do one clean completion per category and verify each type.
+
+Required robbery types:
+1. Coach robbery
+2. Home robbery
+3. Shop robbery
+4. Train robbery
+
+### Common mistakes
+Repeating one robbery type and assuming full progress.
+
+### Recovery
+Check missing type and run that exact robbery category.
+
+## Final Completion Checklist (Human Version)
+Before calling the run complete:
+1. Verify every requirement category in in-game Total Completion.
+2. Verify 90/90 challenges complete.
+3. Verify all long-tail chains (exotics, hunting requests, bones, fish, carvings) are closed.
+4. Resolve anything still unchecked using troubleshooting page.

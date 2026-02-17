@@ -27,6 +27,7 @@ For efficiency, you should:
 2. Follow the chapter route in `/Users/ayushjuvekar/Fun/rdr2-walkthrough/docs/02-master-route.md`.
 3. For any requirement, open `/Users/ayushjuvekar/Fun/rdr2-walkthrough/docs/03-requirements-index.md`.
 4. If something seems stuck, use `/Users/ayushjuvekar/Fun/rdr2-walkthrough/docs/06-branching-logic-matrix.md`.
+5. For all 90 challenges, use `/Users/ayushjuvekar/Fun/rdr2-walkthrough/docs/07-challenges-roadmap.md`.
 
 ## Current Status
 The guide has been rewritten for human readability and chapter-aware routing.

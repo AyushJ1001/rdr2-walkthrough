@@ -6,11 +6,12 @@ If you only read one thing before playing, read this:
 2. Start slow-burn objectives early.
 3. Verify every requirement in the in-game Total Completion tracker.
 
-## The 3-Page Workflow
-Use these three pages together:
+## The 4-Page Workflow
+Use these pages together:
 1. `docs/02-master-route.md` for "what to do now".
 2. `docs/03-requirements-index.md` for "exactly how to do it".
 3. `docs/06-branching-logic-matrix.md` for "what to do when it goes wrong".
+4. `docs/07-challenges-roadmap.md` for "how to pace all 90 challenges".
 
 ## Session Routine That Works
 At the start of each session:

@@ -30,6 +30,14 @@ Start these as early as possible:
 4. Rock carvings and dreamcatchers.
 5. Challenge categories (all of them, in rotation).
 
+Challenge-specific early starts that should happen in Chapter 2:
+1. Master Hunter 1 (`skin 3 deer`).
+2. Herbalist 1 (`pick 6 yarrow`).
+3. Horseman 1 (`kill 5 rabbits from horseback`).
+4. Sharpshooter 1 (`kill 3 flying birds`).
+5. Weapons Expert 1 (`knife kills`).
+6. Survivalist 1 right after fishing unlock (`catch 3 bluegill`).
+
 Start these when chapter-locked:
 1. Exotics (`Duchesses and Other Animals`) after Chapter 4 unlock.
 2. Final New Austin-dependent tasks in epilogue.
@@ -49,6 +57,7 @@ If any objective stalls for more than 20-30 minutes:
 1. Stop brute forcing.
 2. Open the troubleshooting guide (`docs/06-branching-logic-matrix.md`).
 3. Use the specific recovery step for that type of stall.
+4. Re-open challenge pacing in `docs/07-challenges-roadmap.md` if the stall is challenge-related.
 
 ## Endgame Rule
 By the time you reach epilogue cleanup, you should be finishing leftovers, not starting entire systems.

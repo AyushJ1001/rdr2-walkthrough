@@ -1,85 +1,181 @@
-# Master Route (Best Order For 100% Completion)
+# Master Route (Detailed, Chapter-by-Chapter, 100% Optimized)
 
-This route is built for efficiency, not roleplay pacing. It assumes you want the cleanest path to 100% with the least painful cleanup.
+This is the practical order that minimizes endgame pain.
+
+The core idea is simple:
+- push story enough to unlock systems,
+- start long-tail side content as soon as possible,
+- keep challenge/compendium progress moving continuously,
+- leave only true map-locked tasks for epilogue.
+
+## Before You Begin (Save Structure)
+Create three saves and keep them:
+1. Main progress save.
+2. Pre-high-risk challenge save.
+3. Weekly rollback safety save.
+
+This prevents one bad session from wasting multiple hours.
 
 ## Chapter 1 (Colter)
-Do only required story missions. This chapter is linear and mostly tutorial.
+Objective: finish required missions only.
 
-## Chapter 2 (Horseshoe Overlook) - Build Your Foundation
-This is where your 100% run is won or lost.
+There is almost no meaningful 100% side progress to force here, so keep momentum and move to Chapter 2 quickly.
 
-Do now:
-1. Begin your compendium habit: study animals/plants/horses whenever you pass them.
-2. Begin challenge progression in every available category.
-3. Start stranger strands that directly feed required collectibles.
-4. Start chance encounter counting by traveling naturally (avoid overusing fast travel).
-5. Do easy misc requirements while in towns:
-   - one bath,
-   - one show,
-   - one theater visit,
-   - table games.
+## Chapter 2 (Horseshoe Overlook) - The Most Important Setup Chapter
+This chapter determines how painful your final 20% will be.
 
-Strong early stranger priorities:
+### Story unlock order you should prioritize in Chapter 2
+Push these missions early so your side-content tools open up:
+1. `Exit Pursued by a Bruised Ego` (Hosea)
+   - unlocks stable access and opens early legendary hunting systems.
+2. `Polite Society, Valentine Style` + Valentine town flow
+   - opens practical town services loop.
+3. `The Spines of America` (Hosea)
+   - unlocks wagon fence flow, important for Bandit progression.
+4. `A Fisher of Men`
+   - unlocks fishing, which opens Survivalist progression and legendary fish setup.
+
+### Challenge onboarding in Chapter 2 (exact first targets)
+Start all nine categories here, with concrete rank-1 triggers:
+1. **Bandit 1**: Hold up 5 townsfolk.
+   - Best place: roads outside Valentine so you can escape fast.
+2. **Explorer 1**: Find one treasure map.
+   - Start with Jack Hall Gang chain.
+3. **Gambler 1**: Win 5 hands of poker.
+   - Best place: Valentine saloon.
+4. **Herbalist 1**: Pick 6 Yarrow.
+   - Best area: open fields around Horseshoe Overlook.
+5. **Horseman 1**: Kill 5 rabbits from horseback.
+   - Best area: Heartlands at dawn.
+6. **Master Hunter 1**: Skin 3 deer.
+   - Best area: Heartlands deer herds near camp.
+7. **Sharpshooter 1**: Kill 3 flying birds.
+   - Best area: Dakota River and Heartlands sky lanes.
+8. **Survivalist 1**: Catch 3 Bluegill.
+   - Do right after fishing unlock.
+9. **Weapons Expert 1**: Kill 3 enemies with a knife.
+   - Use isolated camps/road ambushes, not town fights.
+
+If you do nothing else in Chapter 2, do this challenge onboarding block.
+
+### Collectibles you should start immediately in Chapter 2
 1. `Smoking and Other Hobbies` (cigarette cards).
+   - Start now; finish one set early with bulk premium cigarette method.
 2. `Geology for Beginners` (rock carvings).
-3. `A Fisher of Fish` (legendary fish chain).
-4. `A Test of Faith` (dinosaur bones chain).
+   - Start now so every mountain trip can progress it.
+3. `A Test of Faith` (dinosaur bones).
+   - Start now; clear all eastern bones before epilogue.
+4. `A Fisher of Fish` (legendary fish).
+   - Start now; fish naturally during travel loops.
+5. Dreamcatchers and Point of Interest requirement.
+   - Start now while crossing New Hanover repeatedly.
 
-## Chapter 3 (Clemens Point) - Expand Access and Keep Momentum
-Do now:
-1. Push bounties while town travel routes are active.
-2. Continue challenge rotation (do not single-tree grind).
-3. Continue compendium counters passively.
-4. Keep chance encounter count moving.
+### Compendium habits to build in Chapter 2
+1. Study every new animal before killing/skinning.
+2. Pick every new herb species when seen.
+3. Study horses in stable menus and wild herds.
+4. Use varied weapon classes in normal combat so weapon count grows passively.
 
-Important unlock note:
-- Horse fence access from Chapter 3 mission flow makes certain challenge steps cleaner.
+### Miscellaneous objectives to clear early in Chapter 2
+Do these in one Valentine/early-town loop:
+1. Take one bath.
+2. Play at least one table game.
+3. Attend one show (if available in route town).
 
-## Chapter 4 (Shady Belle / Saint Denis) - Start Exotics
-This is the key unlock chapter for a smooth 100% route.
+This removes low-value clutter from later chapters.
 
-Do now:
-1. Start `Duchesses and Other Animals` after its Chapter 4 unlock.
-2. Work Saint Denis-heavy objectives in one block:
-   - ranters/ravers/campaigners,
-   - theater and city misc,
-   - side mission strands in city area.
-3. Continue collectible chains that overlap with current travel.
+## Chapter 3 (Clemens Point) - Expand Economy and Continue Parallel Progress
+Objective: keep all three lanes moving (story + challenges + long-tail side content).
 
-Do not postpone exotics until the very end if you can avoid it.
+### What to do in Chapter 3
+1. Keep stranger strand count climbing toward 10.
+2. Continue bounties when passing sheriff towns.
+3. Push challenge ranks in rotation:
+   - avoid grinding one tree to death.
+4. Keep chance encounters progressing by riding naturally between objectives.
+5. Start building robbery-type completion while Bandit challenges overlap.
 
-## Chapter 5 (Guarma) - Keep Story Moving
-This chapter is short and linear.
+### Important Chapter 3 unlock impact
+- Horse fence access in Chapter 3 improves specific Bandit/Horseman workflows.
 
-Do now:
-1. Focus story progression.
-2. No major completion detours needed.
+### Good Chapter 3 checkpoint targets
+By end of Chapter 3, you should ideally have:
+1. All 9 challenge categories unlocked and active.
+2. Cigarette card requirement done or near done.
+3. Rock carvings and bones partially complete.
+4. Stranger strands at or near half of required total.
+5. Compendium counters comfortably advancing (not stagnant).
+
+## Chapter 4 (Shady Belle / Saint Denis) - Start Exotics Immediately
+Objective: open and push the most notorious long-tail quest before endgame.
+
+### Critical Chapter 4 action
+Start `Duchesses and Other Animals` as soon as the unlock is available.
+
+Do not postpone this until the end. This quest becomes much worse if delayed.
+
+### Saint Denis efficiency block
+While in Saint Denis, batch these together:
+1. Exotics objective progress.
+2. Ranters/ravers/campaigners interactions.
+3. Theater objective.
+4. Table game cleanup.
+5. Additional stranger strands available in city flow.
+
+### Challenge work in Chapter 4
+Keep ranks moving, especially categories people usually delay:
+1. Gambler ranks (chip away steadily).
+2. Survivalist ranks (while fishing/crafting routes are active).
+3. Weapons Expert ranks (during controlled combat routes).
+
+## Chapter 5 (Guarma) - Story Priority Chapter
+Objective: move through story efficiently.
+
+Do not try to force full completion progress here. Keep focus on returning to open-map state.
 
 ## Chapter 6 (Beaver Hollow) - Pre-Epilogue Stabilization
-Do now:
-1. Keep challenge progress moving.
-2. Continue compendium counters.
-3. Close as many open non-epilogue requirements as practical.
+Objective: reduce endgame cleanup to genuinely gated leftovers.
 
-Before the chapter finale:
-1. Make a clean safety save.
-2. Make sure your trackers and notes are up to date.
+### What to close before epilogue
+1. Complete as many challenge ranks as possible outside New Austin gates.
+2. Push compendium counters to near-target levels.
+3. Finish outstanding non-gated stranger strands.
+4. Keep random encounter count moving until complete.
 
-## Epilogue 1-2 - Final Gated Cleanup
-Now finish what truly requires post-story map/state.
+### End-of-Chapter-6 checkpoint
+Before finishing Chapter 6, aim to have:
+1. All easy/mid collectibles done.
+2. Exotics heavily progressed.
+3. Hunting requests through non-epilogue portion.
+4. Minimal open misc tasks.
 
-Do now:
-1. New Austin pieces of dinosaur bones and legendary fish.
-2. Remaining gang hideouts in New Austin.
-3. Graves sweep.
+## Epilogue (Part 1 + 2) - True Cleanup Phase
+Objective: finish only what is truly locked behind post-story state.
+
+### Priority cleanup order in epilogue
+1. New Austin-gated dinosaur bones.
+2. New Austin legendary fish and route leftovers.
+3. New Austin hideouts if still pending.
 4. Final hunting request stage.
-5. Remaining challenge or compendium leftovers.
+5. Graves sweep.
+6. Remaining challenge ranks requiring late-map conditions.
 
-## Final Verification Pass
-When you think you are done:
+### What epilogue should NOT be
+Epilogue should not be where you first start major systems.
+If you did the route correctly, this is surgical cleanup, not a second full playthrough.
+
+## Final Verification Sequence (Mandatory)
+When you believe you are done:
 1. Open `Progress > Total Completion`.
-2. Verify every category block is checked.
-3. Resolve any missing line item before declaring complete.
+2. Check every category block one by one.
+3. For any unchecked line, reopen requirement detail and resolve exactly that line.
+4. Recheck after each fix.
 
-## The Route in One Sentence
-Start long systems early, keep all progress lanes moving through the story, then use epilogue only for true lock-gated leftovers.
+## If You Get Stuck
+Use `docs/06-branching-logic-matrix.md` as a direct issue-to-solution map.
+
+## One-page route summary
+1. Chapter 2: unlock systems + start all long-tail lanes.
+2. Chapter 3-4: heavy parallel progress (especially exotics in Chapter 4).
+3. Chapter 5-6: maintain momentum, avoid new backlog.
+4. Epilogue: finish only hard-gated leftovers and verify 100%.
