@@ -1,54 +1,29 @@
 # Conflict Log
 
 ## Purpose
-This log tracks factual disagreements between approved sources and records resolution outcomes. No unresolved high-impact conflict may be silently ignored.
+Track disagreements or uncertain claims so the walkthrough never presents uncertain guidance as guaranteed truth.
 
-## Conflict Resolution Workflow
-1. Detect contradiction and create conflict record immediately.
-2. Identify claim scope and affected requirement IDs.
-3. Rank evidence by source tier.
-4. Run additional verification if required.
-5. Choose provisional or final resolution.
-6. Update affected entries and confidence tags.
-7. Close record only when resolution criteria are met.
-
-## Conflict Severity Levels
-1. Critical: Can cause route blockage, incorrect completion state, or false success claim.
-2. High: Can cause significant inefficiency or repeated failure.
-3. Medium: Affects optimization or optional branch preference.
-4. Low: Terminology or formatting mismatch without execution impact.
-
-## Conflict Record Schema
-Each record must contain:
-1. `conflict_id`
-2. `date_opened`
-3. `status`
-4. `severity`
-5. `affected_requirement_ids`
-6. `claim_statement`
-7. `source_claims`
-8. `analysis_notes`
-9. `provisional_resolution`
-10. `final_resolution`
-11. `confidence_after_resolution`
-12. `owner`
-13. `date_closed`
+## Status Legend
+1. `Open`: unresolved, requires more verification.
+2. `Investigating`: evidence gathering in progress.
+3. `Provisional`: temporary route decision chosen.
+4. `Resolved`: final decision locked.
+5. `Superseded`: replaced by later verified decision.
 
 ## Conflict Table
 
 | conflict_id | date_opened | status | severity | affected_requirement_ids | claim_statement | source_claims | provisional_resolution | final_resolution | confidence_after_resolution | owner | date_closed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CFG-0001 | 2026-02-17 | Open | Medium | REQ-SYS-DEPENDENCY-WAVE-A | Placeholder scaffold conflict record for format validation | SRC-T2-CHECKLIST-GTABASE vs SRC-T2-WIKI-FANDOM claim ordering mismatch | Use conservative dependency order until Tier 1 corroboration | Pending | Medium | Unassigned | Pending |
+| CFG-0001 | 2026-02-17 | Provisional | Medium | REQ-MSC-RANTER-001 | Exact NPC set that counts for ranters/ravers/campaigners differs by guide phrasing | SRC-T2-POWERPYX-100 gives broad interaction requirement; SRC-T2-RDR2ORG-SPECIAL-CHARS gives candidate list | Use Saint Denis dense-interaction route and rely on in-game tracker increments | Pending in-game field verification pass | Medium | Repo Maintainer | Pending |
+| CFG-0002 | 2026-02-17 | Provisional | Medium | REQ-COL-GRAVES-001 | Regional grave naming/position wording varies across sources | SRC-T2-GTABASE-100 confirms 9 grave requirement; exact per-grave phrasing differs by community maps | Keep 9-name checklist and verify each through objective count increments | Pending coordinate pass with map screenshots | Medium | Repo Maintainer | Pending |
+| CFG-0003 | 2026-02-17 | Open | Medium | REQ-COM-WEAPON-001 | Whether some special/variant weapons contribute to the fastest 48-weapon route differs by source | SRC-T2-GTABASE-100 gives count target; weapon-level optimization varies in community guides | Use broad class coverage list and verify by compendium counter, not assumed weapon list | Pending practical fastest-path test run | Medium | Repo Maintainer | Pending |
 
-## Status Values
-1. Open
-2. Investigating
-3. Provisional
-4. Resolved
-5. Superseded
+## Conflict Handling Workflow
+1. Record conflict immediately when discovered.
+2. List affected requirement IDs and exact claim in dispute.
+3. Choose conservative provisional route that still advances completion.
+4. Verify against in-game tracker and update confidence.
+5. Close conflict only after reproducible confirmation.
 
-## Closing Criteria
-1. Evidence hierarchy evaluated and documented.
-2. Affected requirement entries updated.
-3. Confidence tags updated to match available evidence.
-4. Route/branch references adjusted if resolution changes sequence.
+## Closeout Rule
+No `Critical` or `High` severity conflict may remain open at final publication state.

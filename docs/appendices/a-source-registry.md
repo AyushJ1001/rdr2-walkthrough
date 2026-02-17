@@ -1,40 +1,39 @@
 # Source Registry
 
 ## Purpose
-This registry defines approved evidence sources, usage boundaries, and verification obligations for the walkthrough.
+This registry defines which sources are allowed, how they can be used, and the verification burden for promoting a claim to high confidence.
 
-## Tier Model
-1. Tier 1: Highest authority. Use as primary truth when available.
-2. Tier 2: High-quality supporting references. Use when Tier 1 detail is incomplete.
-3. Tier 3: Edge-case support only. Never use as sole basis for high-confidence claims.
+## Source Tier Rules
+1. Tier 1: Preferred whenever available.
+2. Tier 2: Structured secondary sources used for route and requirement detail.
+3. Tier 3: Edge-case support only; cannot independently justify high-confidence gameplay claims.
 
-## Source Usage Rules
-1. A factual gameplay claim must include at least one registered source ID.
-2. If Tier 1 exists for a claim, Tier 1 must be preferred.
-3. If Tier 1 is unavailable, require two independent Tier 2 sources for high confidence.
-4. Tier 3 can support nuance but cannot independently establish high confidence.
-5. Any unresolved contradiction requires an entry in `b-conflict-log.md`.
+## Active Source Catalog
 
-## Source Table
+| source_id | tier | title | url | authority_basis | allowed_uses | disallowed_uses | known_gaps | verification_burden |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SRC-T1-INGAME-PROGRESS | Tier 1 | In-game Progress / Total Completion / Compendium | N/A | First-party game state | Final completion truth, objective counters, checkbox validation | None when objective is explicitly tracked in game | Some mechanics not fully explained by UI | Always verify final state in-game before marking complete |
+| SRC-T1-ROCKSTAR-SUPPORT | Tier 1 | Rockstar Support RDR2 Update Notes | https://support.rockstargames.com/articles/360010941613/Red-Dead-Redemption-2-Title-Update-1-09-Notes-PS4-Xbox-One | Publisher-maintained technical notes | Patch-era behavior context and known issues | Route-level collectible optimization | Not a full 100% guide | Use for behavior context, not as sole collectible source |
+| SRC-T1-PIGGYBACK-GUIDE | Tier 1 | Red Dead Redemption 2 Complete Official Guide | https://www.piggyback.com/en/guide/red-dead-redemption-2/ | Official licensed guide | Canonical reference checks where available | Live patch-specific behavior confirmation | Edition/version coverage differences | Cross-check high-impact claims against in-game tracker |
+| SRC-T2-GTABASE-100 | Tier 2 | GTABase 100% Completion Checklist | https://www.gtabase.com/red-dead-redemption-2/checklists/red-dead-redemption-2-100-completion-checklist | Structured full-checklist secondary source | Requirement counts, top-level completion checklist structure | Final arbitration against in-game tracker | Some details concise rather than step-by-step | Pair with in-game verification and at least one additional source for nuanced claims |
+| SRC-T2-POWERPYX-100 | Tier 2 | PowerPyx RDR2 100% Guide Checklist | https://www.powerpyx.com/red-dead-redemption-2-100-guide-checklist/ | Structured completion walkthrough source | Efficient route hints and requirement sequencing support | Sole authority for tracker truth | Strategy-biased shortcuts may vary by player state | Verify each requirement via in-game tracker |
+| SRC-T2-POWERPYX-BOUNTIES | Tier 2 | PowerPyx All Bounty Hunting Missions | https://www.powerpyx.com/red-dead-redemption-2-all-bounty-hunting-missions-locations/ | Focused secondary guide for bounty chains | Bounty poster ordering and location planning | Completion truth independent of tracker | Some posters chapter-gated | Cross-check with in-game bounty counter |
+| SRC-T2-POWERPYX-GANG-HIDEOUTS | Tier 2 | PowerPyx All Gang Hideout Locations | https://www.powerpyx.com/red-dead-redemption-2-all-gang-hideout-locations/ | Focused hideout reference | Required 6-hideout list and epilogue note | General gang lore beyond completion use | Variant behavior across editions | Validate against in-game hideout objective |
+| SRC-T2-POWERPYX-SHACKS | Tier 2 | PowerPyx All Shack Locations | https://www.powerpyx.com/red-dead-redemption-2-all-shack-locations/ | Focused shack checklist source | Discoverable shack coverage and route support | Exact discovery trigger behavior in all cases | Some entries are map-only media-first | Confirm each shack increment in tracker |
+| SRC-T2-REDDEADWIKI-STRANGERS | Tier 2 | Red Dead Wiki - Strangers | https://reddead.fandom.com/wiki/Strangers | Broad stranger mission catalog | Full stranger strand list and chapter availability context | Final completion truth independent of tracker | Community-maintained edits | Pair with in-game stranger count verification |
+| SRC-T2-REDDEADWIKI-HIDEOUTS | Tier 2 | Red Dead Wiki - Gang Hideouts / Gangs in RDR2 | https://reddead.fandom.com/wiki/Gang_Hideouts | Community-maintained hideout context | Supplemental hideout and gang compendium context | Sole authority for required hideout set | Includes RDR/RDO mixed context | Validate against in-game 6/6 requirement |
+| SRC-T2-REDDEADWIKI-HUNTREQ | Tier 2 | Red Dead Wiki - A Better World, A New Friend | https://reddead.fandom.com/wiki/A_Better_World%2C_A_New_Friend | Quest-specific community reference | Hunting request structure and epilogue gating context | Sole source for perfect carcass strategy | Limited tactical detail vs dedicated guides | Pair with GTABase/RDR2.org and in-game poster progression |
+| SRC-T2-REDDEADWIKI-CHALLENGES | Tier 2 | RDR2.org Challenges Wiki | https://www.rdr2.org/wiki/challenges/ | Structured all-challenge table | Challenge rank requirement text | Final challenge completion truth independent of in-game tracker | Wording variants across regions/patches | Confirm rank completion in challenge menu |
+| SRC-T2-GTABASE-HUNTREQ | Tier 2 | GTABase Hunting Request Checklist | https://www.gtabase.com/red-dead-redemption-2/side-missions/stranger-missions/a-better-world-a-new-friend | Structured hunting request breakdown | Request-by-request animal lists | Exact animal spawn troubleshooting | May omit niche spawn tricks | Validate with poster progression and mail acceptance |
+| SRC-T2-RDR2ORG-EXOTICS | Tier 2 | RDR2.org Exotics Guide | https://www.rdr2.org/guides/red-dead-redemption-2-exotics-guide/ | Focused exotics objective guide | Exotics request item counts and order | Final requirement confirmation independent of tracker | Spawn behavior can vary by state/time | Verify quest and total completion objective updates in-game |
+| SRC-T2-RDR2ORG-SPECIAL-CHARS | Tier 2 | RDR2.org Special Characters Guide | https://www.rdr2.org/guides/special-characters-guide/ | NPC encounter reference | Ranters/ravers/campaigner candidate planning | Objective completion truth independent of tracker | Not tailored specifically to 100% misc tracker | Use as candidate pool, verify objective in-game |
 
-| source_id | tier | title | url | authority_basis | allowed_uses | disallowed_uses | known_gaps | verification_burden | status |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SRC-T1-INGAME-PROGRESS | Tier 1 | In-Game Progress And Compendium Data | N/A | First-party live game state | Completion checks; unlock confirmation; verification | External claim support where game state is ambiguous without context | Some mechanics may not be fully explained in UI | Capture exact observed state notes during validation | Active |
-| SRC-T1-ROCKSTAR-SUPPORT | Tier 1 | Rockstar Support And Title Update Notes | https://support.rockstargames.com/ | Official publisher-maintained support material | Patch behavior context; official known issue references | Detailed execution walkthroughs when not provided | May not cover all side-content specifics | Cross-check affected claims against in-game behavior | Active |
-| SRC-T1-PIGGYBACK-GUIDE | Tier 1 | Red Dead Redemption 2 Complete Official Guide | https://www.piggyback.com/en/guide/red-dead-redemption-2/ | Officially licensed guide publication | Structured reference for official guide data points | Sole authority if version mismatch or edition ambiguity exists | Edition/version drift risk | Validate against in-game state where feasible | Active |
-| SRC-T2-CHECKLIST-GTABASE | Tier 2 | GTABase 100% Checklist | https://www.gtabase.com/red-dead-redemption-2/checklists/red-dead-redemption-2-100-completion-checklist | Structured completion-oriented secondary source | Requirement coverage checks; category breakdown corroboration | Final tie-break without supporting source | Potential omissions or interpretation bias | Pair with another Tier 2 or Tier 1 | Active |
-| SRC-T2-WIKI-FANDOM | Tier 2 | Red Dead Wiki 100% Completion Page | https://reddead.fandom.com/wiki/100%25_Completion_(RDR2) | Community-maintained structured reference | Supplemental requirement descriptions; terminology alignment | Single-source authority for edge mechanics | Community edit volatility | Version-check and corroborate critical claims | Active |
-| SRC-T2-INTERACTIVE-MAP | Tier 2 | Red Dead Interactive Map | https://reddead.gg/map/ | Structured map-focused secondary source | Location cross-checking and route support | Mechanic rule authority without corroboration | Marker completeness may vary | Validate critical coordinates with additional source | Active |
-| SRC-T2-POWERPYX-ROADMAP | Tier 2 | PowerPyx Trophy Guide Roadmap | https://www.powerpyx.com/red-dead-redemption-2-trophy-guide-roadmap/ | High-detail community guide with mission notes | Gold mission tactics and challenge context where relevant | Defining project scope beyond Story 100% | Trophy emphasis can distort 100% priorities | Extract only Story-100%-relevant portions with annotations | Active |
-| SRC-T3-EDGE-THREADS | Tier 3 | Community Threads And Forum Discussions | Various | Anecdotal edge-case observations | Edge-case hypothesis generation and conflict investigation | High-confidence publishing without corroboration | Reliability and reproducibility variability | Require Tier 1 or dual Tier 2 confirmation for promotion | Active |
-| SRC-T3-VIDEO-DEMONSTRATIONS | Tier 3 | Creator Video Demonstrations | Various | Visual demonstrations of execution patterns | Clarifying complex execution flow after stronger sources are consulted | Standalone authority for deterministic requirements | Version drift and undocumented edits | Use only as supplemental evidence | Active |
+## Confidence Promotion Rules
+1. High confidence requires in-game verification plus at least one structured source for guidance claims.
+2. Medium confidence is used when guidance is reproducible but spawn/trigger variance is common.
+3. Low confidence is reserved for unresolved edge-case behavior.
 
-## Confidence Mapping Guidance
-1. High confidence: Tier 1 confirmation or dual Tier 2 with no conflict.
-2. Medium confidence: One Tier 2 plus stable in-game observation, or temporary unresolved nuance.
-3. Low confidence: Tier 3-supported edge case without higher-tier resolution.
-
-## Registry Maintenance Protocol
-1. Add new sources with complete metadata using `docs/templates/source-note-template.md`.
-2. Update status when a source becomes outdated, inaccessible, or superseded.
-3. Record reasoning when changing source tier assignments.
+## Source Conflict Rule
+1. In-game tracker state overrides external source disagreement.
+2. If two Tier 2 sources disagree, pick conservative route and log issue in conflict log.
+3. Do not silently remove disputed claims.

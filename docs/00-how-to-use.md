@@ -1,78 +1,72 @@
 # How To Use This Walkthrough
 
-## Purpose Of This Document
-This file explains operational usage of the walkthrough while you are actively playing. It defines how to select a reading mode, how to track progress, and how to handle divergence from the recommended route.
+## What This Guide Is
+This repository is a completion operations manual, not a lightweight checklist.
 
-## Reading Modes
-Choose one of these modes at session start.
+Practical meaning:
+1. `docs/02-master-route.md` tells you what to do next.
+2. `docs/03-requirements-index.md` tells you exactly how to do it.
+3. `docs/06-branching-logic-matrix.md` tells you how to recover when something goes off-plan.
 
-### Mode A: Route-First Execution
-Use if you want a near-linear progression experience.
-1. Start in `docs/02-master-route.md`.
-2. Follow route steps in order.
-3. Open linked canonical entries in `docs/03-requirements-index.md` when a step requires full detail.
-4. Check `docs/06-branching-logic-matrix.md` if your save state does not match route assumptions.
+## Core Workflow (Per Session)
+1. Open current route phase and pick one step.
+2. Open linked requirement entry and execute its exact steps.
+3. If tracker does not update, open linked branch ID and resolve.
+4. Mark checklist items in the web app only after in-game verification.
 
-### Mode B: Requirement-First Execution
-Use if you are cleaning up specific categories.
-1. Start in `docs/03-requirements-index.md`.
-2. Find the target requirement by category or ID.
-3. Execute full canonical steps.
-4. Use the linked route phase to rejoin chronological progression.
+## Three Reading Modes
 
-### Mode C: Branch-First Recovery
-Use if your current save state diverges heavily from planned order.
+### Mode A: Route First (recommended default)
+1. Stay in `docs/02-master-route.md`.
+2. Open requirement links as needed.
+3. Use branch links only on failure/desync.
+
+### Mode B: Requirement First
+1. Use `docs/03-requirements-index.md` when cleaning one category.
+2. Rejoin route phase via `best_route_phase` field.
+
+### Mode C: Branch First (recovery mode)
 1. Start in `docs/06-branching-logic-matrix.md`.
-2. Identify matching branch conditions.
-3. Apply branch recovery guidance.
-4. Return to route or requirement index after state normalization.
+2. Resolve branch issue.
+3. Return to route step listed in branch recovery.
 
-## Session Start Protocol
-Before each play session:
-1. Identify active phase in `docs/02-master-route.md`.
-2. Confirm open requirements and unfinished subitems.
-3. Review prerequisite states for the next three route steps.
-4. Confirm branch risks likely to appear in this session.
-5. Queue required loadout, supplies, and traversal setup from canonical entries.
+## Checklist Behavior In Web App
+1. Every list item can be checked/crossed out.
+2. Link-based items stay synchronized across pages.
+3. State persists in localStorage.
+4. `Reset all checks` clears all completion marks.
 
-## Session Execution Protocol
-During each play session:
-1. Execute one route step at a time.
-2. For each route step, open canonical requirement detail and follow exact steps.
-3. Record deviations immediately using branch IDs.
-4. If a failure event occurs, switch to failure mode and recovery instructions before continuing.
-5. Mark evidence captured for verification fields.
+## Verification Standard
+Never complete a requirement based only on memory.
 
-## Session End Protocol
-After each session:
-1. Mark completed route steps and requirement IDs.
-2. Update branch scenario outcomes.
-3. Record unresolved blockers.
-4. Add any source ambiguity discovered during execution into conflict log draft notes.
-5. Define re-entry point for next session.
+Required sequence:
+1. Perform objective.
+2. Open `Progress > Total Completion`.
+3. Confirm exact checkbox/counter.
+4. Then check item in docs app.
 
-## Divergence Handling
-If you intentionally or accidentally do actions out of route order:
-1. Do not continue blindly.
-2. Locate affected requirement IDs.
-3. Use branch matrix to classify your new state.
-4. Apply branch-specific correction path.
-5. Rejoin route only when entry criteria are satisfied.
+## Daily Session Plan (Suggested)
+1. 5 min: route + prerequisites review.
+2. 60-120 min: execute 1-3 route steps.
+3. 10 min: branch cleanup and tracker confirmation.
+4. 5 min: log next route re-entry point.
 
-## Progress Tracking Standard
-Track progress at three levels:
-1. Requirement level: completion state and verification evidence.
-2. Subitem level: partial progress and blockers.
-3. Branch level: deviations, trigger conditions, and closure status.
+## High-Risk Tasks To Isolate
+1. Exotics request farming.
+2. Hunting requests with perfect carcasses.
+3. Challenge streak/timed ranks.
+4. Late compendium weapon/equipment counting.
 
-## Confidence And Uncertainty Handling
-1. Treat low-confidence instructions as provisional until cross-verified.
-2. If two sources conflict, log conflict and proceed with the highest-tier available recommendation.
-3. Do not silently overwrite uncertain data.
+## Do Not Do This
+1. Do not skip tracker verification after major milestones.
+2. Do not run one challenge tree to rank 10 before touching others.
+3. Do not postpone all RNG-heavy content to endgame.
 
-## Quick Links
-1. Route: [`docs/02-master-route.md`](02-master-route.md)
-2. Canonical entries: [`docs/03-requirements-index.md`](03-requirements-index.md)
-3. Branch matrix: [`docs/06-branching-logic-matrix.md`](06-branching-logic-matrix.md)
-4. Source registry: [`docs/appendices/a-source-registry.md`](appendices/a-source-registry.md)
-5. Conflict log: [`docs/appendices/b-conflict-log.md`](appendices/b-conflict-log.md)
+## Fast Navigation Links
+1. Strategy: [`docs/01-completion-strategy.md`](01-completion-strategy.md)
+2. Master route: [`docs/02-master-route.md`](02-master-route.md)
+3. Requirements: [`docs/03-requirements-index.md`](03-requirements-index.md)
+4. Gold methodology: [`docs/04-gold-medal-methodology.md`](04-gold-medal-methodology.md)
+5. Mechanics primer: [`docs/05-completion-mechanics-primer.md`](05-completion-mechanics-primer.md)
+6. Branch matrix: [`docs/06-branching-logic-matrix.md`](06-branching-logic-matrix.md)
+7. Source registry: [`docs/appendices/a-source-registry.md`](appendices/a-source-registry.md)
