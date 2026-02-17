@@ -146,13 +146,13 @@ Deep-dive links:
 - Tips:
   1. Starting this in Chapter 2 avoids wasted carving discoveries.
 
-### Step 2.11: Gambler 1 (Win 5 Poker Hands)
-- Location: Valentine poker table.
+### Step 2.11: Who is Not Without Sin
+- Location: Reverend marker at Flatneck Station.
 - Prerequisites: Step 2.10.
-- Exact objective: Win 5 hands of poker.
-- Progress impact: starts Gambler early while Valentine is active in route.
+- Gold: `docs/04-gold-medal-methodology.md#who-is-not-without-sin`.
+- Progress impact: story progression and poker/gambler unlock.
 - Tips:
-  1. Play stable hands; do not force risky pots for speed.
+  1. This is placed before Gambler 1 intentionally because it unlocks poker flow.
 
 ### Step 2.12: Explorer 1 (Find a Treasure Map)
 - Location: Jack Hall Gang map pickup route.
@@ -186,13 +186,13 @@ Deep-dive links:
 - Tips:
   1. Follow Javier instantly during escape segments.
 
-### Step 2.16: Who is Not Without Sin
-- Location: Reverend marker.
+### Step 2.16: Gambler 1 (Win 5 Poker Hands)
+- Location: Valentine poker table.
 - Prerequisites: Step 2.15.
-- Gold: `docs/04-gold-medal-methodology.md#who-is-not-without-sin`.
-- Progress impact: story progression.
+- Exact objective: Win 5 hands of poker.
+- Progress impact: starts Gambler after poker unlock from Step 2.11.
 - Tips:
-  1. Use disciplined horse stamina usage for race control.
+  1. Play stable hands; do not force risky pots for speed.
 
 ### Step 2.17: A Fisher of Men
 - Location: Abigail and Jack at camp.
