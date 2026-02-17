@@ -72,17 +72,17 @@ Deep-dive links:
 - Location: Camp to Valentine.
 - Prerequisites: Chapter 2 start.
 - Gold: `docs/04-gold-medal-methodology.md#polite-society-valentine-style`.
-- Progress impact: opens Valentine flow.
+- Progress impact: opens the first stable town loop.
 - Tips:
-  1. Trigger Karen rescue quickly.
+  1. Trigger the Karen rescue quickly to protect timer and pacing.
 
 ### Step 2.02: Americans at Rest
 - Location: Valentine saloon.
 - Prerequisites: Step 2.01.
 - Gold: `docs/04-gold-medal-methodology.md#americans-at-rest`.
-- Progress impact: required story progression.
+- Progress impact: required story progression and fast early medal attempt.
 - Tips:
-  1. Stay aggressive in melee to protect timer.
+  1. Stay in close on Tommy and keep hit cadence high.
 
 ### Step 2.03: Exit Pursued by a Bruised Ego
 - Location: Hosea marker at camp.
@@ -90,140 +90,275 @@ Deep-dive links:
 - Gold: `docs/04-gold-medal-methodology.md#exit-pursued-by-a-bruised-ego`.
 - Progress impact: stable and hunting economy unlock.
 - Tips:
-  1. This mission is early on purpose for route efficiency.
+  1. This unlock is intentionally early because the rest of the chapter depends on it.
 
-### Step 2.04: Paying a Social Call
-- Location: Kieran marker.
+### Step 2.04: Master Hunter 1 (Skin 3 Deer)
+- Location: Heartlands plains around camp.
 - Prerequisites: Step 2.03.
-- Gold: `docs/04-gold-medal-methodology.md#paying-a-social-call`.
-- Progress impact: story progression.
+- Exact objective: Skin 3 deer.
+- Progress impact: challenge category started in the best chapter window.
 - Tips:
-  1. Stay on sidearms for objective integrity.
+  1. Use this as your first hunting warm-up after Hosea mission.
+  2. Skin immediately and verify challenge increment before leaving area.
 
-### Step 2.05: A Quiet Time
-- Location: Javier in Valentine.
+### Step 2.05: Herbalist 1 (Pick 6 Yarrow)
+- Location: Fields around Horseshoe Overlook.
 - Prerequisites: Step 2.04.
+- Exact objective: Pick 6 Yarrow.
+- Progress impact: starts Herbalist early and prevents late herb backlog.
+- Tips:
+  1. Pick only confirmed Yarrow plants, not mixed nearby herbs.
+
+### Step 2.06: Horseman 1 (Kill 5 Rabbits from Horseback)
+- Location: Heartlands rabbit lanes at dawn/dusk.
+- Prerequisites: Step 2.05.
+- Exact objective: Kill 5 rabbits while mounted.
+- Progress impact: starts Horseman in optimal terrain.
+- Tips:
+  1. Use controlled trot speed to stabilize aim before firing.
+
+### Step 2.07: Sharpshooter 1 (Kill 3 Flying Birds)
+- Location: Dakota River and Heartlands sky paths.
+- Prerequisites: Step 2.06.
+- Exact objective: Kill 3 flying birds.
+- Progress impact: starts Sharpshooter without dedicated grind.
+- Tips:
+  1. Track bird flight path before raising sights.
+
+### Step 2.08: Start `A Test of Faith`
+- Location: Deborah MacGuiness near Horseshoe area.
+- Prerequisites: Step 2.07.
+- Progress impact: starts dinosaur-bone stranger strand early.
+- Tips:
+  1. Trigger quest now so bones encountered during travel always have purpose.
+
+### Step 2.09: Start `Smoking and Other Hobbies`
+- Location: Flatneck Station area (Phineas T. Ramsbottom).
+- Prerequisites: Step 2.08.
+- Progress impact: starts cigarette-card requirement route.
+- Tips:
+  1. Start now even if full set is not completed in one sitting.
+
+### Step 2.10: Start `Geology for Beginners`
+- Location: Francis Sinclair cabin west of Strawberry.
+- Prerequisites: Step 2.09.
+- Progress impact: starts rock-carving requirement route.
+- Tips:
+  1. Starting this in Chapter 2 avoids wasted carving discoveries.
+
+### Step 2.11: Gambler 1 (Win 5 Poker Hands)
+- Location: Valentine poker table.
+- Prerequisites: Step 2.10.
+- Exact objective: Win 5 hands of poker.
+- Progress impact: starts Gambler early while Valentine is active in route.
+- Tips:
+  1. Play stable hands; do not force risky pots for speed.
+
+### Step 2.12: Explorer 1 (Find a Treasure Map)
+- Location: Jack Hall Gang map pickup route.
+- Prerequisites: Step 2.11.
+- Exact objective: Find one treasure map.
+- Progress impact: starts Explorer line before chapter transition.
+- Tips:
+  1. Confirm challenge tick immediately after obtaining map.
+
+### Step 2.13: Paying a Social Call
+- Location: Kieran marker.
+- Prerequisites: Step 2.12.
+- Gold: `docs/04-gold-medal-methodology.md#paying-a-social-call`.
+- Progress impact: story progression and combat cadence setup.
+- Tips:
+  1. Keep sidearm-only objective intact during mission.
+
+### Step 2.14: Weapons Expert 1 (Kill 3 Enemies with a Knife)
+- Location: isolated roadside enemies/camps near Valentine zone.
+- Prerequisites: Step 2.13.
+- Exact objective: Kill 3 enemies with a knife.
+- Progress impact: starts Weapons Expert without forced late grind.
+- Tips:
+  1. Use isolated targets, not dense law zones.
+
+### Step 2.15: A Quiet Time
+- Location: Javier in Valentine.
+- Prerequisites: Step 2.14.
 - Gold: `docs/04-gold-medal-methodology.md#a-quiet-time`.
 - Progress impact: story progression.
 - Tips:
-  1. Follow Javier immediately in escape segments.
+  1. Follow Javier instantly during escape segments.
 
-### Step 2.06: Who is Not Without Sin
+### Step 2.16: Who is Not Without Sin
 - Location: Reverend marker.
-- Prerequisites: Step 2.05.
+- Prerequisites: Step 2.15.
 - Gold: `docs/04-gold-medal-methodology.md#who-is-not-without-sin`.
 - Progress impact: story progression.
 - Tips:
-  1. Use controlled stamina bursts in the race.
+  1. Use disciplined horse stamina usage for race control.
 
-### Step 2.07: A Fisher of Men
+### Step 2.17: A Fisher of Men
 - Location: Abigail and Jack at camp.
-- Prerequisites: Step 2.06.
+- Prerequisites: Step 2.16.
 - Gold: `docs/04-gold-medal-methodology.md#a-fisher-of-men`.
-- Progress impact: fishing unlock for Survivalist and legendary fish lines.
+- Progress impact: fishing unlock.
 - Tips:
-  1. Slow reel inputs to avoid input mistakes.
+  1. Slow input rhythm during reel prompts.
 
-### Step 2.08: The Spines of America
+### Step 2.18: Survivalist 1 (Catch 3 Bluegill)
+- Location: Dakota River / Flat Iron edge starter spots.
+- Prerequisites: Step 2.17 (fishing unlocked).
+- Exact objective: Catch 3 Bluegill.
+- Progress impact: starts Survivalist immediately after unlock.
+- Tips:
+  1. Do this immediately so the unlock is converted into progress.
+
+### Step 2.19: The Spines of America
 - Location: Hosea marker.
-- Prerequisites: Step 2.07.
+- Prerequisites: Step 2.18.
 - Gold: `docs/04-gold-medal-methodology.md#the-spines-of-america`.
 - Progress impact: wagon fence loop unlock.
 - Tips:
-  1. Immediate extraction route after theft start.
+  1. Run clean theft route for timer and efficiency.
 
-### Step 2.09: Money Lending and Other Sins I
+### Step 2.20: Bandit 1 (Hold Up 5 Townsfolk)
+- Location: roads outside Valentine and Heartlands crossroads.
+- Prerequisites: Step 2.19.
+- Exact objective: Hold up 5 townsfolk.
+- Progress impact: starts Bandit in the safest early window.
+- Tips:
+  1. Rob on road edges and disengage before law snowballs.
+
+### Step 2.21: Start `A Better World, A New Friend`
+- Location: Hunting Request poster at Valentine station.
+- Prerequisites: Step 2.20.
+- Progress impact: starts hunting-request requirement line.
+- Tips:
+  1. Take poster now so small-carcass collection can begin passively.
+
+### Step 2.22: Start `A Fisher of Fish`
+- Location: Jeremy Gill at Flat Iron Lake dock.
+- Prerequisites: Step 2.21 and fishing rod unlocked.
+- Progress impact: starts legendary fish stranger strand.
+- Tips:
+  1. Activate quest now; complete catches as route passes each lake/river.
+
+### Step 2.23: Dreamcatcher Route Kickoff
+- Location: New Hanover dreamcatcher cluster routes.
+- Prerequisites: Step 2.22.
+- Progress impact: starts 20-dreamcatcher requirement early.
+- Tips:
+  1. Run nearest cluster only in this step; do not over-grind yet.
+
+### Step 2.24: Point of Interest Registration
+- Location: one easy POI (for example Tiny Church region).
+- Prerequisites: Step 2.23.
+- Progress impact: completes the one-POI requirement line early.
+- Tips:
+  1. Confirm journal/inspection register before leaving.
+
+### Step 2.25: Misc Requirement - Take 1 Bath
+- Location: Valentine hotel.
+- Prerequisites: Step 2.24.
+- Progress impact: clears one misc one-off requirement.
+- Tips:
+  1. Complete full interaction and verify in tracker.
+
+### Step 2.26: Misc Requirement - Table Games Start
+- Location: Valentine saloon (poker/dominoes depending table availability).
+- Prerequisites: Step 2.25.
+- Progress impact: starts table-game completion requirement.
+- Tips:
+  1. Register at least one complete game here.
+
+### Step 2.27: Money Lending and Other Sins I
 - Location: Strauss marker.
-- Prerequisites: Step 2.08.
+- Prerequisites: Step 2.26.
 - Gold: `docs/04-gold-medal-methodology.md#money-lending-and-other-sins-i`.
-- Progress impact: required debt chain progression.
+- Progress impact: debt chain progression.
 - Tips:
-  1. Minimize melee exposure indoors.
+  1. Avoid damage spikes in close quarters.
 
-### Step 2.10: We Loved Once and True I
+### Step 2.28: We Loved Once and True I
 - Location: Mary letter chain.
-- Prerequisites: Step 2.09.
+- Prerequisites: Step 2.27.
 - Gold: `docs/04-gold-medal-methodology.md#we-loved-once-and-true-i`.
-- Progress impact: keeps chapter journal clean.
+- Progress impact: clears early optional story chain.
 - Tips:
-  1. Complete immediately when available.
+  1. Complete immediately to avoid chain drift.
 
-### Step 2.11: Pouring Forth Oil I
-- Location: John/Abigail camp chain.
-- Prerequisites: Step 2.10.
+### Step 2.29: Pouring Forth Oil I
+- Location: John/Abigail chain.
+- Prerequisites: Step 2.28.
 - Gold: `docs/04-gold-medal-methodology.md#pouring-forth-oil-i`.
 - Progress impact: train-heist chain setup.
 - Tips:
-  1. Resolve peacefully objective route.
+  1. Keep approach clean to satisfy peaceful route objective.
 
-### Step 2.12: Pouring Forth Oil II
+### Step 2.30: Pouring Forth Oil II
 - Location: John marker.
-- Prerequisites: Step 2.11.
+- Prerequisites: Step 2.29.
 - Gold: `docs/04-gold-medal-methodology.md#pouring-forth-oil-ii`.
-- Progress impact: advances heist setup.
+- Progress impact: train-heist chain progression.
 - Tips:
-  1. Keep wagon path clean and direct.
+  1. Drive direct line, avoid collisions.
 
-### Step 2.13: The Sheep and the Goats
+### Step 2.31: The Sheep and the Goats
 - Location: John in Valentine.
-- Prerequisites: Step 2.12.
+- Prerequisites: Step 2.30.
 - Gold: `docs/04-gold-medal-methodology.md#the-sheep-and-the-goats`.
 - Progress impact: major chapter gate.
 - Tips:
-  1. Headshot pacing and no-heal discipline.
+  1. Slow down shots to protect accuracy and headshot pacing.
 
-### Step 2.14: An American Pastoral Scene
+### Step 2.32: An American Pastoral Scene
 - Location: Micah chain.
-- Prerequisites: Step 2.13.
+- Prerequisites: Step 2.31.
 - Gold: `docs/04-gold-medal-methodology.md#an-american-pastoral-scene`.
 - Progress impact: story progression.
 - Tips:
-  1. Avoid speculative shots; preserve accuracy.
+  1. Do not spam fire under timer pressure.
 
-### Step 2.15: The First Shall Be Last
-- Location: Javier rescue chain.
-- Prerequisites: Step 2.14.
+### Step 2.33: The First Shall Be Last
+- Location: Javier rescue line.
+- Prerequisites: Step 2.32.
 - Gold: `docs/04-gold-medal-methodology.md#the-first-shall-be-last`.
 - Progress impact: story progression.
 - Tips:
-  1. Deliberate scoped headshots only.
+  1. Use clean long-scope shots only.
 
-### Step 2.16: Blessed are the Meek?
-- Location: Micah jailbreak chain.
-- Prerequisites: Step 2.15.
+### Step 2.34: Blessed are the Meek?
+- Location: Micah jailbreak line.
+- Prerequisites: Step 2.33.
 - Gold: `docs/04-gold-medal-methodology.md#blessed-are-the-meek`.
 - Progress impact: story progression.
 - Tips:
-  1. Set up the multi-kill dynamite objective deliberately.
+  1. Set up grouped enemies before dynamite throw.
 
-### Step 2.17: Pouring Forth Oil IV
+### Step 2.35: Pouring Forth Oil IV
 - Location: train robbery execution.
-- Prerequisites: Step 2.16.
+- Prerequisites: Step 2.34.
 - Gold: `docs/04-gold-medal-methodology.md#pouring-forth-oil-iv`.
-- Progress impact: closes oil chain.
+- Progress impact: closes oil chain and chapter combat setup.
 - Tips:
-  1. Prioritize mounted guards before Sean shoots.
+  1. Mounted guards are first priority objective.
 
-### Step 2.18: Chapter 2 Mandatory Side-Checkpoint
-- Location: Heartlands, Valentine, Dakota River, New Hanover starter loops.
-- Prerequisites: Step 2.17 completed.
-- Progress impact: this prevents late-game backlog.
-- Must complete now:
-  1. Start all 9 challenge categories and complete rank 1 in each.
-  2. Specifically complete `Master Hunter 1` now (skin 3 deer).
-  3. Start `A Test of Faith`, `Geology for Beginners`, and `Smoking and Other Hobbies`.
-  4. Start legendary fish line setup (special lures + first catches route planning).
-  5. Complete misc one-offs: one bath, table game progress start, one show if available.
+### Step 2.36: Chapter 2 Readiness Audit (No New Tasks)
+- Location: camp + tracker menus.
+- Prerequisites: Step 2.35.
+- Progress impact: verification gate only.
+- Must verify before transition:
+  1. All nine challenge categories are started and rank 1 is complete.
+  2. `A Test of Faith`, `Smoking and Other Hobbies`, `Geology for Beginners`, `A Better World, A New Friend`, and `A Fisher of Fish` are all active in journal.
+  3. At least one dreamcatcher and one point of interest are registered.
+  4. Bath and initial table-game requirements are already registered.
 - Tips:
-  1. Do not launch Step 2.19 until this checkpoint is complete.
+  1. This step is verification only; do not transition if any line is missing.
 
-### Step 2.19: A Strange Kindness (Chapter Transition Trigger)
+### Step 2.37: A Strange Kindness (Chapter Transition Trigger)
 - Location: Dutch marker at camp.
-- Prerequisites: Step 2.18 complete.
+- Prerequisites: Step 2.36 complete.
 - Gold: `docs/04-gold-medal-methodology.md#a-strange-kindness`.
 - Progress impact: enters Chapter 3.
 - Tips:
-  1. This mission is intentionally last in Chapter 2.
+  1. This mission stays last in Chapter 2 by design.
 
 ---
 
