@@ -55,7 +55,7 @@ Start Chapter 2. Continue through Chapter 6.
 Some strands are chapter-gated.
 
 ### Efficient method
-Use high-overlap strands first:
+Use this exact ten-strand set for best overlap with other 100% requirements:
 1. `A Test of Faith` (Dinosaur Bones)
 2. `A Fisher of Fish` (Legendary Fish)
 3. `Geology for Beginners` (Rock Carvings)
@@ -65,13 +65,84 @@ Use high-overlap strands first:
 7. `The Veteran`
 8. `Arcadia for Amateurs`
 9. `The Noblest of Men, and a Woman`
-10. One additional convenient city/local chain
+10. `The Artist's Way` (or `He's British, Of Course` as backup)
 
-Recommended additional strand pool when one of the above is blocked:
-1. `The Artist's Way`
-2. `He's British, Of Course`
-3. `The Veteran`
-4. `Arcadia for Amateurs`
+### Strand-by-strand route details
+#### `A Test of Faith`
+1. Start location: Deborah MacGuiness at `Horseshoe Overlook` area in Chapter 2.
+2. Prerequisites: Chapter 2 free roam.
+3. Progress impact: directly completes dinosaur-bone requirement line.
+4. Tips:
+   1. Collect eastern bones during Chapter 2-6 travel.
+   2. Leave New Austin bones for epilogue loop.
+
+#### `A Fisher of Fish`
+1. Start location: Jeremy Gill at Flat Iron Lake dock.
+2. Prerequisites: complete `A Fisher of Men` for fishing rod unlock.
+3. Progress impact: directly completes legendary fish requirement line.
+4. Tips:
+   1. Buy all special lures before deep fish routing.
+   2. Pair fish runs with nearby legendary animal and dreamcatcher routes.
+
+#### `Geology for Beginners`
+1. Start location: Francis Sinclair cabin near Strawberry.
+2. Prerequisites: Chapter 2 free roam.
+3. Progress impact: directly completes rock-carving requirement line.
+4. Tips:
+   1. Photograph carvings as you pass them, then mail as one batch.
+   2. Avoid one-by-one returns to post office.
+
+#### `Smoking and Other Hobbies`
+1. Start location: Phineas T. Ramsbottom in Flatneck Station area.
+2. Prerequisites: Chapter 2 free roam.
+3. Progress impact: directly completes cigarette card set requirement.
+4. Tips:
+   1. Use premium-cigarette bulk purchase to finish one full set quickly.
+   2. Mail completed set immediately.
+
+#### `A Better World, A New Friend`
+1. Start location: Hunting request poster at Valentine station.
+2. Prerequisites: Chapter 2 open world access.
+3. Progress impact: directly completes hunting-request requirement line.
+4. Tips:
+   1. Start gathering small carcasses as soon as varmint/bow options are ready.
+   2. Preserve perfect quality and store properly before mail turn-in.
+
+#### `Duchesses and Other Animals`
+1. Start location: Algernon Wasp in Saint Denis.
+2. Prerequisites: Chapter 4 progression.
+3. Progress impact: directly completes exotics requirement line.
+4. Tips:
+   1. This must start in Chapter 4, not late epilogue.
+   2. Pre-collect orchids/plumes while running Bayou and Lemoyne routes.
+
+#### `The Veteran`
+1. Start location: North of O'Creagh's Run.
+2. Prerequisites: Chapter 6 onward.
+3. Progress impact: counts toward stranger-strand quota and gives practical hunting/fishing overlap.
+4. Tips:
+   1. Keep this for later Arthur/early John pacing when mountain routes are active.
+
+#### `Arcadia for Amateurs`
+1. Start location: Albert Mason near Valentine.
+2. Prerequisites: Chapter 2 free roam.
+3. Progress impact: easy multi-part strand that fits natural travel.
+4. Tips:
+   1. Do every part as soon as it appears to prevent journal clutter.
+
+#### `The Noblest of Men, and a Woman`
+1. Start location: Valentine saloon (Calloway chain).
+2. Prerequisites: Chapter 2 free roam.
+3. Progress impact: reliable strand count plus unique-weapon overlap.
+4. Tips:
+   1. Combine gunslinger visits with nearby bounties and compendium routes.
+
+#### `The Artist's Way` (preferred tenth) or `He's British, Of Course` (backup tenth)
+1. Start location: Saint Denis for `The Artist's Way`; New Hanover roadside for `He's British, Of Course`.
+2. Prerequisites: story progression to unlock each chain.
+3. Progress impact: cleanly fills the tenth strand if one preferred strand is stalled.
+4. Tips:
+   1. Pick one and finish it completely instead of splitting progress across both.
 
 ### Locations
 1. Valentine/Heartlands starts several early chains.
@@ -115,6 +186,44 @@ Reliable early-moderate targets:
 3. Mark Johnson (Rhodes)
 4. Joshua Brown (Strawberry)
 5. Lindsey Wofford (Saint Denis)
+
+### Bounty-by-bounty execution notes
+#### Benedict Allbright (Valentine)
+1. Start location: Valentine sheriff office poster.
+2. Prerequisites: poster available after early Chapter 2 progress.
+3. Reward/progress: one of the safest first completions.
+4. Tips:
+   1. Lasso early to avoid chase drag.
+   2. Deliver alive for cleaner payout and less chaos.
+
+#### Ellie Anne Swan (Valentine)
+1. Start location: Valentine sheriff office poster.
+2. Prerequisites: first Valentine poster rotation completed.
+3. Reward/progress: second quick bounty in same town loop.
+4. Tips:
+   1. Use non-lethal takedown to avoid accidental mission fail.
+
+#### Mark Johnson (Rhodes)
+1. Start location: Rhodes sheriff office poster.
+2. Prerequisites: Chapter 3 Rhodes access.
+3. Reward/progress: stable midgame bounty completion.
+4. Tips:
+   1. Control horse chase route before engaging directly.
+
+#### Joshua Brown (Strawberry)
+1. Start location: Strawberry sheriff office poster.
+2. Prerequisites: West map travel availability.
+3. Reward/progress: fills fourth bounty while expanding map familiarity.
+4. Tips:
+   1. Take cover first; Strawberry area gunfights can get messy quickly.
+
+#### Lindsey Wofford (Saint Denis)
+1. Start location: Saint Denis police/sheriff board.
+2. Prerequisites: Chapter 4 Saint Denis access.
+3. Reward/progress: reliable fifth completion to close requirement.
+4. Tips:
+   1. Bring enough ammo for denser urban combat.
+   2. Avoid random civilian incidents while extracting.
 
 ### Locations
 Valentine, Rhodes, Strawberry, Saint Denis, later Blackwater/Tumbleweed.
